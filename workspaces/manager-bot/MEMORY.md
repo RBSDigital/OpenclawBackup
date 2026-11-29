@@ -280,3 +280,7 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-11-26 10:45 UTC)
 
 - Reviewed `.learnings` across all workspace roots since the 2026-11-26 00:04 UTC review. New signal: one Kali health observation confirms nominal gateway/config/connectivity health while recurring global-install update failure and loopback-only binding remain admin-review drift. This is operational/admin-sensitive; no safe auto-promotion, remediation, or new feature action was made.
+
+## Consolidated Memory (2026-11-28 12:04 UTC)
+
+- Reviewed `.learnings` across all workspace roots for the preceding day and since the 2026-11-26 10:45 UTC review. New signal: one Kali health observation confirms nominal gateway/config/connectivity health while recurring global-install update failure, loopback-only binding, and route-precedence drift remain admin-review items. The `rg` fallback note is low-risk and already documented in `AGENTS.md`/`TOOLS.md`; no further promotion, remediation, or feature action was needed.
