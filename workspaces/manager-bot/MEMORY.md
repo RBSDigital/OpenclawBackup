@@ -284,3 +284,11 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-11-28 12:04 UTC)
 
 - Reviewed `.learnings` across all workspace roots for the preceding day and since the 2026-11-26 10:45 UTC review. New signal: one Kali health observation confirms nominal gateway/config/connectivity health while recurring global-install update failure, loopback-only binding, and route-precedence drift remain admin-review items. The `rg` fallback note is low-risk and already documented in `AGENTS.md`/`TOOLS.md`; no further promotion, remediation, or feature action was needed.
+
+## Consolidated Memory (2026-11-29 12:04 UTC)
+
+- Reviewed `.learnings` across all workspace roots for the preceding day and since the 2026-11-27 10:45 UTC review. New signal: one Kali health observation confirms nominal gateway/config/connectivity health while recurring global-install update failure, loopback-only binding, and skill-precedence collision remain admin-review items; its bounded-timeout and explicit-failure delivery guidance is operational/admin-sensitive. The Gmail response-shape correction is already covered by `AGENTS.md`. No safe auto-promotion, remediation, or new feature action was needed.
+
+## Consolidated Memory (2026-11-30 00:04 UTC)
+
+- Reviewed `.learnings` across all workspace roots for the preceding day and since the 2026-11-29 12:04 UTC review. No new entries were added. Existing Gmail response-shape, `python3`, fail-fast, and shell-tool fallback fixes are already durable; recurring Kali update/install, loopback-binding, and precedence drift remains operational/admin-sensitive. No auto-promotion, remediation, or feature action was needed.

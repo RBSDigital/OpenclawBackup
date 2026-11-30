@@ -201,3 +201,30 @@ Endpoint probe used `python`, which is not installed; `python3` is available.
 Use `python3` explicitly in scheduled probes.
 
 ---
+
+## [ERR-20261129-GMAIL-SHAPE] gmail_delivery_verification
+
+**Logged**: 2026-11-29T09:01:00Z
+**Priority**: low
+**Status**: pending
+**Area**: integration
+
+### Summary
+Gmail get returned headers as an object, not the list shape assumed by the first verification parser.
+
+### Error
+`TypeError: string indices must be integers, not 'str'`
+
+### Context
+- Warning email send succeeded; first post-send verification assertion used list-style header parsing.
+- A shape inspection showed `headers` is an object with lowercase fields.
+- Verification then passed using root-level `headers.to`, `headers.subject`, and `body`.
+
+### Suggested Fix
+Keep Gmail response-shape inspection/validation aligned with the actual CLI JSON schema before asserting fields.
+
+### Metadata
+- Reproducible: yes
+- Related Files: /home/vin/.openclaw/workspaces/manager-bot/state/uk-cyber-fraud-snapshot.json
+
+---
