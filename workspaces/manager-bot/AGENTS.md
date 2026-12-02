@@ -179,6 +179,20 @@ Skills define how tools work. Keep environment-specific local notes in this sect
 
 ### Local notes (migrated from TOOLS.md)
 
+# Tooling Notes
+
+## Runtime availability
+
+- Use `python3` explicitly; `python` is not installed in this runtime.
+- Check command availability before relying on convenience helpers. `rg` and the `apply_patch` shell command may be absent; use the available file-discovery and patching tools instead.
+
+## JSON and integration validation
+
+- Inspect the actual JSON shape before writing assertions. Gmail responses used here expose headers as a lowercase-keyed object (for example `headers.to` and `headers.subject`), not a list of header records.
+- Keep mixed root/array `jq` assertions in one root-level expression, and run validation with fail-fast behavior before any delivery step.
+
+
+
 # TOOLS.md - Local Tooling Notes
 
 - Use `python3` explicitly; `python` is not installed on this host.

@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-11-30T08:00:16.320459+00:00",
+  "extracted_at": "2026-12-01T08:00:22.145516+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-11-06",
@@ -1615,7 +1615,7 @@
         },
         {
           "rank": 3,
-          "model": "Gemini 4 Neon (one-pass-agent) xhigh",
+          "model": "Gemini 4 Neon xhigh",
           "score": 57.38,
           "uncertainty": 0.99,
           "calibration_error": null
@@ -1636,7 +1636,7 @@
         },
         {
           "rank": 2,
-          "model": "Muse Spark Open (one-pass-agent) xhigh",
+          "model": "Muse Spark Open xhigh",
           "score": 59.76,
           "uncertainty": 0.88,
           "calibration_error": null
