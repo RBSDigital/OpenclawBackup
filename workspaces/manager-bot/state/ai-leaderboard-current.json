@@ -1,11 +1,11 @@
 {
-  "extracted_at": "2026-12-02T08:00:22.490714+00:00",
+  "extracted_at": "2026-12-03T08:00:18.759627+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-11-06",
     "generation": "v2",
     "url": "https://livebench.ai/#",
-    "models": 42,
+    "models": 43,
     "overall_leaders": [
       {
         "model": "gemini-4-neon",
@@ -214,6 +214,23 @@
         "cost_per_successful_task": null
       },
       {
+        "model": "glm-5.4",
+        "display_name": "GLM-5.4",
+        "provider": "Z.AI",
+        "open_weights": true,
+        "overall": 68.172,
+        "categories": {
+          "Long Agentic": 41.3,
+          "Reasoning": 85.2,
+          "Coding": 74.5,
+          "Browser": 64.5,
+          "Data Analysis": 72.2,
+          "Research": 86.0,
+          "Design": 74.2
+        },
+        "cost_per_successful_task": null
+      },
+      {
         "model": "mimo-v2.6-pro",
         "display_name": "MiMo V2.6 Pro",
         "provider": "Xiaomi",
@@ -329,23 +346,6 @@
           "Data Analysis": 76.4,
           "Research": 73.9,
           "Design": 73.7
-        },
-        "cost_per_successful_task": null
-      },
-      {
-        "model": "mistral-large-4-0",
-        "display_name": "Mistral Large 4 1029",
-        "provider": "Mistral AI",
-        "open_weights": true,
-        "overall": 60.272,
-        "categories": {
-          "Long Agentic": 24.7,
-          "Reasoning": 85.2,
-          "Coding": 79.4,
-          "Browser": 17.4,
-          "Data Analysis": 76.6,
-          "Research": 80.3,
-          "Design": 76.3
         },
         "cost_per_successful_task": null
       }
