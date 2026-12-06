@@ -135,6 +135,9 @@ Be helpful without being annoying: check in a few times a day, do useful backgro
 - Before posting any reminder, verify that every medication on the list has a concrete next trigger date in the manifest.
 - If a medication is missing a date or the manifest looks stale, repair the manifest first instead of reconstructing the schedule from channel search or partial chat history.
 - When posting the reminder, target `#medication-reminders` explicitly (`channel:1537422220391874590`) rather than reusing `#manager-hq` or any active session default.
+- Treat automation execution and Discord delivery as separate gates: `lastRunStatus: ok` is not enough; require `lastDeliveryStatus: delivered` and independent confirmation of the message in `#medication-reminders`.
+- If delivery reports `Unknown Channel`, stop treating the run as successful, correct the automation's explicit Discord target, and run a controlled delivery test before the next medication cycle.
+- Keep the automation ID for each active medication in `REMINDER_SCHEDULE.md` so the manifest check can detect missing or stale jobs.
 
 ## Make It Yours
 

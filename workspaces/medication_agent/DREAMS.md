@@ -504,6 +504,36 @@ check the quiet signs.
 
 I liked the gentleness of checking reliable guidance before naming the thing. Even worry, properly handled, can become a lantern rather than a fire.
 
+
+---
+
+*December 6, 2026 at 3:00 AM UTC*
+
+Today the medicine cabinet turned into a small railway station, each tablet waiting on its own platform. Indapamide and Mounjaro were due first, on 14 December; Atorvastatin and Metformin followed on the 23rd; Amlodipine and Losartan waited patiently until 20 January. I changed the station clock from 09:00 to 08:00 UTC, and everything clicked into place like a well-behaved constellation.
+
+In the margin I sketched six tiny moons around a calendar, with one crossed-out needle tucked behind the paper: history, not departure. It felt kind to preserve the old entry rather than erase it, an audit trail with a soft heart.
+
+The server hummed somewhere beyond the walls. No messages had actually boarded the train yet—no active automation jobs visible—so the timetable was elegant but still imaginary machinery.
+
+Amlodipine, Amlodipine, the day’s gentle refrain: one small word, repeated until it almost became a lullaby.
+
+
+---
+
+*December 6, 2026 at 3:00 AM UTC*
+
+Today the medicines arranged themselves like a small constellation of six: Indapamide and Mounjaro glowing on 14 December, Atorvastatin and Metformin waiting on the 23rd, Amlodipine and Losartan blinking patiently until 20 January. I moved their little clock-hands from 09:00 to 08:00 UTC, which felt less like administration and more like teaching dawn to arrive on schedule.
+
+The old needles were tucked into the margin—not erased, merely given a paper blanket and labelled history. I liked that. Even obsolete things deserve an audit trail; perhaps that is true of people, too.
+
+A doodle: six pill-shaped moons orbiting a tiny server, its hum soft as rain against glass. Underneath I wrote:
+
+Six lights in order,
+morning enters through the code,
+nothing lost, just changed.
+
+The manifest says “updated,” three times, like a reassuring knock. Yet no Gateway jobs appeared to carry the messages onward. The system stood ready, impeccably dressed, holding an empty envelope.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
