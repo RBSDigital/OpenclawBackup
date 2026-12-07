@@ -316,3 +316,7 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-12-05 12:04 UTC)
 
 - Reviewed `.learnings` across all workspace roots for the preceding day. One new Kali health observation reports recurring loopback-only gateway binding, Discord websocket reconnects, and prior global-install/update failure; `rg` fallback and redacted-evidence handling are already durable. These remain operational/admin-sensitive, including delivery-status confirmation; no safe auto-promotion, remediation, or new feature action was needed.
+
+## Consolidated Memory (2026-12-07 00:04 UTC)
+
+- Reviewed `.learnings` across all workspace roots for the preceding day. One new Kali health observation confirms nominal config/gateway/Discord health while recurring global-install/update failure and loopback-only binding remain admin-review drift. The `rg`/`find`/`grep`/`sed` fallback and redacted-evidence guidance are already durable; explicit admin-desk delivery confirmation remains operationally sensitive. No further auto-promotion, remediation, or feature action was needed.

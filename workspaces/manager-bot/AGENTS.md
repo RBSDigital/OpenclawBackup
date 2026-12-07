@@ -180,6 +180,12 @@ Skills define how tools work. Keep environment-specific local notes in this sect
 
 ### Local notes (migrated from TOOLS.md)
 
+# TOOLS.md - Local Tooling Notes
+
+- Scheduled runtimes may not provide `rg` or the shell `apply_patch` helper. Use `find`/`grep`/`sed` for bounded read-only searches and the native patch tool (or a controlled fallback) for edits.
+
+
+
 # Tooling Notes
 
 ## Runtime availability

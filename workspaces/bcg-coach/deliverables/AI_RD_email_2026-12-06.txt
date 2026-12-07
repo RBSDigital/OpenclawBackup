@@ -1,0 +1,17 @@
+AI R&D and Operating Models
+
+Initial dated research edition: 2026-12-06
+
+Topics covered:
+- AI operating systems and enterprise orchestration
+- Agentic process redesign and value realisation
+- Governance, semantic layers, data quality and human-agent operating models
+- AI economics, coding agents, multi-agent systems and platform strategy
+- Responsible AI, global business services, AI-native management, physical AI and the AI company landscape
+
+Editorial conclusion: the strongest near-term opportunity is measurable end-to-end process redesign supported by trusted enterprise context and controlled autonomy. The evidence does not support treating AI adoption alone as proof of enterprise value.
+
+Please review both the report structure and the delivery format. Future editions will preserve prior reports and use a coverage register to avoid repeating topics unless there is a material update.
+
+Google Drive report:
+https://docs.google.com/document/d/1-u7urwLwh3WI_EfN0GtTYT3Ip3Pnfvca/edit
