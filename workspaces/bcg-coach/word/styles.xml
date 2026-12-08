@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><w:styles xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<?xml version='1.0' encoding='utf-8'?>
+<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
   <w:docDefaults>
     <w:rPrDefault>
       <w:rPr>
@@ -16,7 +17,7 @@
   </w:docDefaults>
   <w:latentStyles w:count="276" w:defLockedState="0" w:defQFormat="0" w:defSemiHidden="0" w:defUIPriority="0" w:defUnhideWhenUsed="0" />
   <w:style w:default="1" w:styleId="Normal" w:type="paragraph">
-    <w:name w:val="Normal" />
+    <w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial" /><w:sz w:val="20" /><w:szCs w:val="20" /><w:color w:val="222222" /></w:rPr><w:name w:val="Normal" />
     <w:qFormat />
   </w:style>
   <w:style w:styleId="BodyText" w:type="paragraph">
@@ -56,10 +57,10 @@
       <w:jc w:val="center" />
     </w:pPr>
     <w:rPr>
-      <w:rFonts w:asciiTheme="majorHAnsi" w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" />
-      <w:sz w:val="56" />
-      <w:szCs w:val="56" />
-    </w:rPr>
+      <w:rFonts w:asciiTheme="majorHAnsi" w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial" />
+      <w:sz w:val="34" />
+      <w:szCs w:val="34" />
+    <w:color w:val="17365D" /><w:b /></w:rPr>
   </w:style>
   <w:style w:customStyle="1" w:styleId="TitleChar" w:type="character">
     <w:name w:val="Title Char" />
@@ -87,11 +88,11 @@
       </w:numPr>
     </w:pPr>
     <w:rPr>
-      <w:rFonts w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" />
+      <w:rFonts w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial" />
       <w:spacing w:val="15" />
-      <w:sz w:val="28" />
-      <w:szCs w:val="28" />
-    </w:rPr>
+      <w:sz w:val="22" />
+      <w:szCs w:val="22" />
+    <w:color w:val="666666" /></w:rPr>
   </w:style>
   <w:style w:customStyle="1" w:styleId="SubtitleChar" w:type="character">
     <w:name w:val="Subtitle Char" />
@@ -190,11 +191,11 @@
       <w:outlineLvl w:val="0" />
     </w:pPr>
     <w:rPr>
-      <w:rFonts w:asciiTheme="majorHAnsi" w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" />
-      <w:color w:themeColor="accent1" w:themeShade="BF" w:val="0F4761" />
-      <w:sz w:val="40" />
-      <w:szCs w:val="40" />
-    </w:rPr>
+      <w:rFonts w:asciiTheme="majorHAnsi" w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial" />
+      <w:color w:themeColor="accent1" w:themeShade="BF" w:val="17365D" />
+      <w:sz w:val="28" />
+      <w:szCs w:val="28" />
+    <w:b /></w:rPr>
   </w:style>
   <w:style w:styleId="Heading2" w:type="paragraph">
     <w:name w:val="heading 2" />
@@ -213,11 +214,11 @@
       <w:outlineLvl w:val="1" />
     </w:pPr>
     <w:rPr>
-      <w:rFonts w:asciiTheme="majorHAnsi" w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" />
-      <w:color w:themeColor="accent1" w:themeShade="BF" w:val="0F4761" />
-      <w:sz w:val="32" />
-      <w:szCs w:val="32" />
-    </w:rPr>
+      <w:rFonts w:asciiTheme="majorHAnsi" w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial" />
+      <w:color w:themeColor="accent1" w:themeShade="BF" w:val="1F4E79" />
+      <w:sz w:val="23" />
+      <w:szCs w:val="23" />
+    <w:b /></w:rPr>
   </w:style>
   <w:style w:styleId="Heading3" w:type="paragraph">
     <w:name w:val="heading 3" />
@@ -236,11 +237,11 @@
       <w:outlineLvl w:val="2" />
     </w:pPr>
     <w:rPr>
-      <w:rFonts w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" />
-      <w:color w:themeColor="accent1" w:themeShade="BF" w:val="0F4761" />
-      <w:sz w:val="28" />
-      <w:szCs w:val="28" />
-    </w:rPr>
+      <w:rFonts w:cstheme="majorBidi" w:eastAsiaTheme="majorEastAsia" w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial" />
+      <w:color w:themeColor="accent1" w:themeShade="BF" w:val="404040" />
+      <w:sz w:val="21" />
+      <w:szCs w:val="21" />
+    <w:b /></w:rPr>
   </w:style>
   <w:style w:styleId="Heading4" w:type="paragraph">
     <w:name w:val="heading 4" />

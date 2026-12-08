@@ -1,0 +1,27 @@
+AI R&D and Operating Models
+Research edition: 2026-12-07
+
+EXECUTIVE SUMMARY
+This edition examines the shift from isolated AI tools towards governed enterprise agent platforms. The central business question is not whether organisations can deploy agents, but whether they can redesign end-to-end work around measurable outcomes, trusted data, explicit decision rights and controlled autonomy.
+
+The report finds that:
+1. Enterprise agent platforms are becoming a candidate operating layer, but vendor announcements are not independent evidence of value.
+2. Identity, permissions, evaluation, observability and revocation are becoming core operating controls.
+3. Open protocols may reduce integration friction, but they introduce new risks around delegation, credentials, data leakage and error propagation.
+4. Capability benchmarks, such as task-completion horizons, are useful signals but do not establish business readiness.
+5. Governance and value measurement should be designed into pilots from the outset.
+
+APPENDIX ADDITION
+The revised document includes Appendix A: Evidence and Citation Signal Register. It classifies each research item as an observation, study, framework, protocol or policy development and records:
+- the number of distinct reviewed sources supporting the item;
+- the number of source families represented;
+- a qualitative corroboration signal; and
+- a consultant interpretation of what the signal does and does not prove.
+
+This avoids treating article repetition as proof of industry acceptance. Formal academic citation counts are not used where the source is a current web page, vendor announcement or operating-model concept without a comparable citation index.
+
+REVIEW REQUEST
+Please review the revised page-number display, the executive summary and the Evidence and Citation Signal Register. Feedback should focus on whether the evidence signal is useful for prioritising future research and whether formal citation counts should be added for peer-reviewed papers where reliable data is available.
+
+Google Drive report:
+https://docs.google.com/document/d/14He-v79CechjTEq5Py0Hm6oDuMsxk9kP/edit
