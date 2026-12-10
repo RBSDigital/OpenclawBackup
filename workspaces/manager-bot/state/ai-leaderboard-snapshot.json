@@ -1,11 +1,11 @@
 {
-  "extracted_at": "2026-12-08T08:00:16.089188+00:00",
+  "extracted_at": "2026-12-09T08:00:16.624810+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-11-06",
     "generation": "v2",
     "url": "https://livebench.ai/#",
-    "models": 45,
+    "models": 46,
     "overall_leaders": [
       {
         "model": "gemini-4-neon",
@@ -1298,6 +1298,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "muse-ember-1.1",
+          "display_name": "Muse Ember 1.1",
+          "provider": "Meta",
+          "open_weights": false,
+          "overall": 69.878,
+          "categories": {
+            "Long Agentic": 40.1,
+            "Reasoning": 90.6,
+            "Coding": 78.2,
+            "Browser": 63.7,
+            "Data Analysis": 80.0,
+            "Research": 90.9,
+            "Design": 70.8
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "gpt-6-astra",
           "display_name": "GPT-6 Astra",
           "provider": "OpenAI",
@@ -1362,23 +1379,6 @@
             "Data Analysis": 76.9,
             "Research": 89.5,
             "Design": 75.0
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "claude-opus-5.5",
-          "display_name": "Claude Opus 5.5",
-          "provider": "Anthropic",
-          "open_weights": false,
-          "overall": 83.444,
-          "categories": {
-            "Long Agentic": 72.8,
-            "Reasoning": 92.2,
-            "Coding": 87.1,
-            "Browser": 88.4,
-            "Data Analysis": 80.3,
-            "Research": 88.9,
-            "Design": 83.3
           },
           "cost_per_successful_task": null
         }
