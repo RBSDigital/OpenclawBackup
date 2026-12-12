@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:30:49.196Z",
+  "generatedAt": "2026-12-12T04:30:48.962Z",
   "snapshotPolicy": {
     "privateMemoryFiles": "included in private redacted recovery snapshot",
     "excludedReinstallableOrGeneratedDirs": [
