@@ -1,11 +1,11 @@
 {
-  "extracted_at": "2026-12-11T08:00:20.775464+00:00",
+  "extracted_at": "2026-12-12T08:00:17.577487+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-11-06",
     "generation": "v2",
     "url": "https://livebench.ai/#",
-    "models": 46,
+    "models": 47,
     "overall_leaders": [
       {
         "model": "gemini-4-neon",
@@ -21,6 +21,23 @@
           "Data Analysis": 85.3,
           "Research": 94.5,
           "Design": 81.5
+        },
+        "cost_per_successful_task": null
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "display_name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "open_weights": false,
+        "overall": 85.033,
+        "categories": {
+          "Long Agentic": 74.4,
+          "Reasoning": 90.1,
+          "Coding": 89.1,
+          "Browser": 96.6,
+          "Data Analysis": 82.9,
+          "Research": 86.8,
+          "Design": 84.3
         },
         "cost_per_successful_task": null
       },
@@ -157,23 +174,6 @@
           "Data Analysis": 81.1,
           "Research": 90.1,
           "Design": 80.0
-        },
-        "cost_per_successful_task": null
-      },
-      {
-        "model": "gpt-6.1-terra",
-        "display_name": "GPT-6.1 Terra",
-        "provider": "OpenAI",
-        "open_weights": false,
-        "overall": 78.572,
-        "categories": {
-          "Long Agentic": 55.3,
-          "Reasoning": 88.7,
-          "Coding": 89.2,
-          "Browser": 93.1,
-          "Data Analysis": 82.3,
-          "Research": 79.1,
-          "Design": 79.7
         },
         "cost_per_successful_task": null
       }
@@ -404,6 +404,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra",
+          "provider": "OpenAI",
+          "open_weights": false,
+          "overall": 85.033,
+          "categories": {
+            "Long Agentic": 74.4,
+            "Reasoning": 90.1,
+            "Coding": 89.1,
+            "Browser": 96.6,
+            "Data Analysis": 82.9,
+            "Research": 86.8,
+            "Design": 84.3
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "claude-fable-5.1",
           "display_name": "Claude Fable 5.1",
           "provider": "Anthropic",
@@ -502,23 +519,6 @@
             "Data Analysis": 81.1,
             "Research": 90.1,
             "Design": 80.0
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "claude-sonnet-5.5",
-          "display_name": "Claude Sonnet 5.5",
-          "provider": "Anthropic",
-          "open_weights": false,
-          "overall": 76.794,
-          "categories": {
-            "Long Agentic": 62.5,
-            "Reasoning": 91.6,
-            "Coding": 77.2,
-            "Browser": 89.3,
-            "Data Analysis": 59.5,
-            "Research": 88.0,
-            "Design": 81.3
           },
           "cost_per_successful_task": null
         }
@@ -782,6 +782,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra",
+          "provider": "OpenAI",
+          "open_weights": false,
+          "overall": 85.033,
+          "categories": {
+            "Long Agentic": 74.4,
+            "Reasoning": 90.1,
+            "Coding": 89.1,
+            "Browser": 96.6,
+            "Data Analysis": 82.9,
+            "Research": 86.8,
+            "Design": 84.3
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "gpt-6-astra",
           "display_name": "GPT-6 Astra",
           "provider": "OpenAI",
@@ -848,26 +865,26 @@
             "Design": 70.2
           },
           "cost_per_successful_task": null
-        },
-        {
-          "model": "muse-spark-1.3",
-          "display_name": "Muse Spark 1.3",
-          "provider": "Meta",
-          "open_weights": false,
-          "overall": 68.589,
-          "categories": {
-            "Long Agentic": 47.9,
-            "Reasoning": 89.7,
-            "Coding": 84.4,
-            "Browser": 30.9,
-            "Data Analysis": 79.6,
-            "Research": 82.5,
-            "Design": 74.8
-          },
-          "cost_per_successful_task": null
         }
       ],
       "Browser": [
+        {
+          "model": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra",
+          "provider": "OpenAI",
+          "open_weights": false,
+          "overall": 85.033,
+          "categories": {
+            "Long Agentic": 74.4,
+            "Reasoning": 90.1,
+            "Coding": 89.1,
+            "Browser": 96.6,
+            "Data Analysis": 82.9,
+            "Research": 86.8,
+            "Design": 84.3
+          },
+          "cost_per_successful_task": null
+        },
         {
           "model": "gemini-4-neon",
           "display_name": "Gemini 4 Neon",
@@ -1020,23 +1037,6 @@
             "Design": 80.0
           },
           "cost_per_successful_task": null
-        },
-        {
-          "model": "claude-fable-5.2",
-          "display_name": "Claude Fable 5.2 (xhigh)",
-          "provider": "Anthropic",
-          "open_weights": false,
-          "overall": 84.883,
-          "categories": {
-            "Long Agentic": 82.9,
-            "Reasoning": 88.8,
-            "Coding": 79.2,
-            "Browser": 86.9,
-            "Data Analysis": 81.5,
-            "Research": 94.5,
-            "Design": 85.1
-          },
-          "cost_per_successful_task": null
         }
       ],
       "Data Analysis": [
@@ -1160,6 +1160,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra",
+          "provider": "OpenAI",
+          "open_weights": false,
+          "overall": 85.033,
+          "categories": {
+            "Long Agentic": 74.4,
+            "Reasoning": 90.1,
+            "Coding": 89.1,
+            "Browser": 96.6,
+            "Data Analysis": 82.9,
+            "Research": 86.8,
+            "Design": 84.3
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "gpt-6.1-sol",
           "display_name": "GPT-6.1 Sol",
           "provider": "OpenAI",
@@ -1190,23 +1207,6 @@
             "Data Analysis": 82.3,
             "Research": 79.1,
             "Design": 79.7
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "muse-wonder-1.0",
-          "display_name": "Muse Wonder 1.0",
-          "provider": "Meta",
-          "open_weights": false,
-          "overall": 70.7,
-          "categories": {
-            "Long Agentic": 46.2,
-            "Reasoning": 90.6,
-            "Coding": 74.9,
-            "Browser": 60.0,
-            "Data Analysis": 81.6,
-            "Research": 93.0,
-            "Design": 70.9
           },
           "cost_per_successful_task": null
         }
@@ -1402,6 +1402,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra",
+          "provider": "OpenAI",
+          "open_weights": false,
+          "overall": 85.033,
+          "categories": {
+            "Long Agentic": 74.4,
+            "Reasoning": 90.1,
+            "Coding": 89.1,
+            "Browser": 96.6,
+            "Data Analysis": 82.9,
+            "Research": 86.8,
+            "Design": 84.3
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "claude-opus-5.5",
           "display_name": "Claude Opus 5.5",
           "provider": "Anthropic",
@@ -1534,23 +1551,6 @@
             "Data Analysis": 81.1,
             "Research": 90.1,
             "Design": 80.0
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "deepseek-v4.1-flash-1017",
-          "display_name": "DeepSeek V4.1 Flash 1017",
-          "provider": "DeepSeek",
-          "open_weights": true,
-          "overall": 70.256,
-          "categories": {
-            "Long Agentic": 38.8,
-            "Reasoning": 89.1,
-            "Coding": 80.4,
-            "Browser": 67.2,
-            "Data Analysis": 79.5,
-            "Research": 78.6,
-            "Design": 79.8
           },
           "cost_per_successful_task": null
         }

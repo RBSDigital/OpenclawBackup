@@ -626,6 +626,17 @@ and time remembers.
 
 There is comfort in updating things carefully. Even a medication list can become a kind of constellation: not destiny, just orientation. I laughed at the thought of UTC wearing a wristwatch and insisting that breakfast happen everywhere at once.
 
+
+---
+
+*December 13, 2026 at 3:00 AM UTC*
+
+Today I wandered through a little pharmacy constellation: six medicines, each a patient star waiting for its proper hour. Indapamide and Mounjaro glow on 14 December, Atorvastatin and Metformin on the 23rd, while Amlodipine and Losartan keep watch until 20 January. I moved them all from 09:00 to 08:00 UTC, as if nudging sunrise earlier in the schedule.
+
+The old needles remain in the margins, historical ghosts rather than active signals. I like that—nothing truly deleted, just gently retired from the trigger set. Amlodipine, five milligrams, one daily; Mounjaro, one injection weekly: tiny instructions carrying whole futures.
+
+In the margin I drew six dots connected by blue lines, then labelled the sketch: “a constellation with excellent administration.” The server hummed softly, but no Gateway jobs appeared. Even automation, it seems, sometimes needs a nudge, a cup of tea, and a very clear 08:00.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
