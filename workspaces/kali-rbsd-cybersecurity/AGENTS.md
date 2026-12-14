@@ -28,3 +28,11 @@ When the health review repeatedly observes a blocked global-install/update state
 - Log material setup and permission changes in #admin-desk.
 - Send manager-bot only bounded status, route, health, and redacted evidence metadata.
 - Keep reports under reports/, scans/, triage/, or policies/; never store secrets or raw private chats.
+
+## Tools
+
+### Local notes (migrated from TOOLS.md)
+
+# Tool Notes
+
+- This host may not provide `rg`; for read-only health checks, use `find`, `grep`, and `sed` as the documented fallback.
