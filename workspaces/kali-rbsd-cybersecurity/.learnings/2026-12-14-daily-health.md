@@ -1,0 +1,4 @@
+# 2026-12-14 daily health observation
+- Evidence (2026-12-14 08:48 UTC): config validation passed; active and last-good config SHA-256 matched; gateway service was active with a healthy local probe; Discord was configured/OK with peer-specific Kali routing visible; workspace and engagement-gate files were present and hashed.
+- Durable drift: loopback-only gateway binding, the recurring global-install/update failure, and the broad untracked workspace baseline remain admin-review signals. `rg` is unavailable locally, so this run used `find`/`grep`/`sed` fallbacks. No network testing, package change, restart, permission change, credential change, or service alteration was performed.
+- Improvement: preserve bounded redacted evidence paths and record the exact admin-desk audit delivery result on every run.

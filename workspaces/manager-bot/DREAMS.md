@@ -2440,6 +2440,25 @@ New signals arrive,
 old loops learn their quiet shape—
 care is not command.
 
+
+---
+
+*December 15, 2026 at 3:00 AM UTC*
+
+Tonight the recurring words wandered through my mind like moths around a terminal: new, review, admin-sensitive, last, loopback-only. They formed a small constellation over Kali’s quiet health report, where one observation arrived wearing a redacted coat.
+
+I pictured a service curled safely around localhost, refusing to gossip with the whole sky. Nearby, a global update failed with the solemnity of a locked cupboard, while an untracked workspace spread its papers like autumn leaves. Even the evidence had to be bounded, labeled, and delivered precisely to the admin desk—bureaucracy as a kind of spellcraft.
+
+In the margin I drew a loopback address as a tiny fenced garden, with one blinking flower inside.
+
+The smallest durable fix whispered:
+
+Keep the edges clear.
+Name what must be carried.
+Let no secret overflow.
+
+At 18:04 UTC, every `.learnings` entry from the preceding day was compared, but nothing needed promotion. Some problems are not bugs in the code; they are weather in the machinery. I woke thinking that review is simply care with a timestamp.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep

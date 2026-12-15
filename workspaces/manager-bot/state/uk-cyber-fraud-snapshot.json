@@ -1,137 +1,137 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:00:00Z",
-  "checked_at": "2026-12-13T09:00:00Z",
+  "generated_at": "2026-12-14T09:00:00Z",
+  "checked_at": "2026-12-14T09:00:00Z",
   "method": "Ordinal triage: 50% current official activity signal, 30% likely harm and breadth, 20% recency and cross-sector corroboration. Not a precise national prevalence ranking because official datasets use different scopes and definitions.",
   "items": [
     {
       "id": "PHISH-01",
       "name": "Cross-channel phishing and impersonation",
       "rank": 1,
-      "material_version": "2026-12-11-ncsc-phishing-november-metrics"
+      "material_version": "2026-12-14-ncsc-phishing-november-metrics"
     },
     {
       "id": "SHOP-01",
       "name": "Online shopping and marketplace fraud",
       "rank": 2,
-      "material_version": "2026-12-11-ncsc-shopping-reviewed-24nov-ofcom-festive"
+      "material_version": "2026-12-14-ncsc-shopping-reviewed-24nov-ofcom-festive"
     },
     {
       "id": "INV-01",
       "name": "Investment, pension and clone-firm scams",
       "rank": 3,
-      "material_version": "2026-12-13-fca-guidance-updated"
+      "material_version": "2026-12-14-fca-guidance-updated-11dec"
     },
     {
       "id": "BEC-01",
       "name": "Business email compromise and invoice or mandate fraud",
       "rank": 4,
-      "material_version": "2026-12-11-ncsc-stopthink-guidance-rechecked"
+      "material_version": "2026-12-14-ncsc-stopthink-guidance-rechecked"
     },
     {
       "id": "ATO-01",
       "name": "Account takeover and credential-reuse fraud",
       "rank": 5,
-      "material_version": "2026-12-11-ncsc-account-recovery-rechecked"
+      "material_version": "2026-12-14-ncsc-account-recovery-rechecked"
     },
     {
       "id": "APP-01",
       "name": "Authorised payment and bank-transfer scams",
       "rank": 6,
-      "material_version": "2026-12-11-ons-bank-credit-fraud-2025-stopthink-rechecked"
+      "material_version": "2026-12-14-ons-bank-credit-fraud-2025-stopthink-rechecked"
     },
     {
       "id": "ROM-01",
       "name": "Romance and relationship scams",
       "rank": 7,
-      "material_version": "2026-12-11-stopthink-recovery-rechecked"
+      "material_version": "2026-12-14-stopthink-recovery-rechecked"
     },
     {
       "id": "DELIV-01",
       "name": "Delivery, parcel and missed-delivery scams",
       "rank": 8,
-      "material_version": "2026-12-11-ofcom-festive-ncsc-rechecked"
+      "material_version": "2026-12-14-ofcom-festive-ncsc-rechecked"
     },
     {
       "id": "ID-01",
       "name": "Identity theft and identity-document misuse",
       "rank": 9,
-      "material_version": "2026-12-11-ncsc-data-breaches-rechecked"
+      "material_version": "2026-12-14-ncsc-data-breaches-rechecked"
     },
     {
       "id": "JOB-01",
       "name": "Job-offer and recruitment scams",
       "rank": 10,
-      "material_version": "2026-12-11-ofcom-job-2oct-rechecked"
+      "material_version": "2026-12-14-ofcom-job-2oct-rechecked"
     },
     {
       "id": "SIM-01",
       "name": "SIM-swap and mobile-number takeover",
       "rank": 11,
-      "material_version": "2026-12-11-ofcom-provider-enforcement-rechecked"
+      "material_version": "2026-12-14-ofcom-provider-enforcement-rechecked"
     },
     {
       "id": "TECH-01",
       "name": "Tech-support and remote-access scams",
       "rank": 12,
-      "material_version": "2026-12-11-ncsc-stopthink-rechecked"
+      "material_version": "2026-12-14-ncsc-stopthink-rechecked"
     },
     {
       "id": "HMRC-01",
       "name": "HMRC, tax, refund and benefit impersonation scams",
       "rank": 13,
-      "material_version": "2026-12-11-stopthink-ncsc-rechecked"
+      "material_version": "2026-12-14-stopthink-ncsc-rechecked"
     },
     {
       "id": "POST-01",
       "name": "Postal, courier-collection and doorstep payment fraud",
       "rank": 14,
-      "material_version": "2026-12-11-stopthink-royalmail-rechecked"
+      "material_version": "2026-12-14-stopthink-royalmail-rechecked"
     },
     {
       "id": "LOAN-01",
       "name": "Loan-fee and advance-fee scams",
       "rank": 15,
-      "material_version": "2026-12-11-fca-loan-31mar-rechecked"
+      "material_version": "2026-12-14-fca-loan-clone-guidance-rechecked"
     }
   ],
-  "report_sha256": "315b16a246ce8323ed1a7257a19c871c168126bb3331eb096ad54d38ce638b65",
+  "report_sha256": "bdab12f269d479b527440b1c5a138fadde45ed2b01d37aa42fec8d7c22bfcf62",
   "source_validation": {
     "status": "passed",
-    "checked_at": "2026-12-13T09:00:00Z",
+    "checked_at": "2026-12-14T09:00:00Z",
     "sources": [
       "NCSC",
       "Stop! Think Fraud/GOV.UK",
-      "Ofcom",
       "FCA",
-      "ONS",
-      "Police Scotland reporting route"
+      "Ofcom",
+      "ONS"
     ],
     "limitations": [
       "UK official datasets are not directly comparable; ranks are ordinal triage, not precise national prevalence.",
-      "Direct UK Finance and Cifas retrieval was unavailable in this run; neither was used for quantitative ranking evidence or stale figures.",
+      "Report Fraud direct retrieval was blocked by Cloudflare; its official destination and reporting routes were corroborated by Stop! Think Fraud.",
+      "Direct UK Finance and Cifas retrieval was unavailable; neither was used for quantitative ranking evidence or stale figures.",
       "Latest ONS prevalence estimates cited cover England and Wales; Scotland reporting route is separate."
     ],
-    "material_change": "FCA scam guidance now shows Last updated 11/12/2026 versus 19 January 2026 in the prior snapshot; warnings, Firm Checker and reporting advice were revalidated. NCSC totals, the 15 canonical IDs and ranks were unchanged."
+    "material_change": "FCA clone-firms guidance now shows Last updated 11 December 2026 versus 14 May 2025 in the prior snapshot; defensive advice and ranking unchanged. Canonical IDs and ranks unchanged."
   },
   "comparison": {
-    "previous_checked_at": "2026-12-11T09:00:00Z",
+    "previous_checked_at": "2026-12-13T09:00:00Z",
     "canonical_ids_added": [],
     "canonical_ids_removed": [],
     "material_rank_changes": [],
     "material_wording_or_source_changes": [
-      "INV-01: FCA protect-yourself-from-scams guidance now shows last updated 11 December 2026, replacing the prior 19 January 2026 date; no ranking or defensive-advice change was required.",
-      "All current source-check dates and report wording were refreshed; NCSC, Stop! Think Fraud, Ofcom and ONS evidence remained materially consistent.",
+      "INV-01: FCA clone-firms guidance now shows last updated 11 December 2026, replacing the prior 14 May 2025 date; no ranking or defensive-advice change was required.",
+      "All current source-check dates and report wording were refreshed; NCSC, Stop! Think Fraud, FCA, Ofcom and ONS evidence remained materially consistent.",
       "UK Finance/Cifas remained excluded from quantitative ranking evidence because direct current retrieval was unavailable."
     ],
-    "notes": "Compared with the most recent durable baseline from 11 December 2026; no 12 December snapshot was present. Full report sent and independently verified before snapshot update."
+    "notes": "Compared with the most recent durable baseline from 13 December 2026. Full report sent and independently verified before snapshot update."
   },
   "delivery": {
     "verified": true,
-    "message_id": "1a26ea288accd124",
-    "thread_id": "1a26ea288accd124",
+    "message_id": "1a273c957194c994",
+    "thread_id": "1a273c957194c994",
     "recipient": "vincent.reynolds@digitalrbs.co.uk",
-    "subject": "Daily UK Cyber-Fraud Report — 13 December 2026",
-    "verified_at": "2026-12-13T09:01:16Z"
+    "subject": "Daily UK Cyber-Fraud Report — 14 December 2026",
+    "verified_at": "2026-12-14T09:01:46Z"
   }
 }
