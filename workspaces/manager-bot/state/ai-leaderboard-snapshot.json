@@ -1,11 +1,11 @@
 {
-  "extracted_at": "2026-12-14T08:00:20.335956+00:00",
+  "extracted_at": "2026-12-15T08:00:23.506878+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-11-06",
     "generation": "v2",
     "url": "https://livebench.ai/#",
-    "models": 47,
+    "models": 48,
     "overall_leaders": [
       {
         "model": "gemini-4-neon",
@@ -197,6 +197,23 @@
         "cost_per_successful_task": null
       },
       {
+        "model": "deepseek-v4.1-flash-1214",
+        "display_name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "open_weights": true,
+        "overall": 72.561,
+        "categories": {
+          "Long Agentic": 45.8,
+          "Reasoning": 91.1,
+          "Coding": 81.1,
+          "Browser": 70.8,
+          "Data Analysis": 79.4,
+          "Research": 82.4,
+          "Design": 77.4
+        },
+        "cost_per_successful_task": null
+      },
+      {
         "model": "deepseek-v4.1-flash-1017",
         "display_name": "DeepSeek V4.1 Flash 1017",
         "provider": "DeepSeek",
@@ -329,23 +346,6 @@
           "Data Analysis": 74.2,
           "Research": 77.5,
           "Design": 71.1
-        },
-        "cost_per_successful_task": null
-      },
-      {
-        "model": "qwen3.8-max",
-        "display_name": "Qwen3.8 Max",
-        "provider": "Alibaba",
-        "open_weights": true,
-        "overall": 60.917,
-        "categories": {
-          "Long Agentic": 26.6,
-          "Reasoning": 88.2,
-          "Coding": 60.9,
-          "Browser": 49.4,
-          "Data Analysis": 78.4,
-          "Research": 72.8,
-          "Design": 76.6
         },
         "cost_per_successful_task": null
       }
@@ -678,19 +678,19 @@
           "cost_per_successful_task": null
         },
         {
-          "model": "kimi-k3.1-pro",
-          "display_name": "Kimi K3.1 Pro",
-          "provider": "Moonshot AI",
+          "model": "deepseek-v4.1-flash-1214",
+          "display_name": "DeepSeek V4.1 Flash 1214",
+          "provider": "DeepSeek",
           "open_weights": true,
-          "overall": 68.65,
+          "overall": 72.561,
           "categories": {
-            "Long Agentic": 38.7,
+            "Long Agentic": 45.8,
             "Reasoning": 91.1,
-            "Coding": 67.8,
-            "Browser": 75.9,
-            "Data Analysis": 79.1,
-            "Research": 82.1,
-            "Design": 73.7
+            "Coding": 81.1,
+            "Browser": 70.8,
+            "Data Analysis": 79.4,
+            "Research": 82.4,
+            "Design": 77.4
           },
           "cost_per_successful_task": null
         }

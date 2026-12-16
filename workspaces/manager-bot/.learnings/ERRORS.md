@@ -228,3 +228,29 @@ Keep Gmail response-shape inspection/validation aligned with the actual CLI JSON
 - Related Files: /home/vin/.openclaw/workspaces/manager-bot/state/uk-cyber-fraud-snapshot.json
 
 ---
+
+## [ERR-20261215-001] leaderboard-report-send-wrapper
+
+**Logged**: 2026-12-15T08:00:00Z
+**Priority**: low
+**Status**: resolved
+**Area**: automation
+
+### Summary
+Local Python wrapper syntax error prevented the first Gmail send attempt.
+
+### Error
+`SyntaxError: invalid syntax` caused by multiple assignments after a conditional statement on one line.
+
+### Context
+- The deterministic extractor succeeded.
+- The send wrapper failed before invoking `gog`; no email was sent.
+
+### Suggested Fix
+Use separate statements inside conditional branches and validate the wrapper before delivery.
+
+### Metadata
+- Reproducible: no
+- Related Files: state/ai-leaderboard-current.json
+
+---
