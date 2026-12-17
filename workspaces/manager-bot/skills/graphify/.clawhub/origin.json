@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "graphify",
+  "ownerHandle": "fantox",
+  "installedAt": 1797420842817,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "a885f173523ae9e514513e67f29297304d1a8ca16e10e64e2412b480f6140bf6",
+    "integrity": "sha256-qIXxc1I66eUUUT5n8pKXME0ajKFuEOZOJBK0gPYUC/Y="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "73609202e14498f34b26d784ee8fa4c63bd6f92b4c67948176cfa1f23b09cb08"
+  },
+  "fileTreeSha256": "sha256:cbc4289d330193ada9bfe61541ff6fac9793aa2646122952f03da4186c5ea4c1",
+  "installedVersion": "2.1.0"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:30:50.068Z",
+  "generatedAt": "2026-12-17T04:30:51.773Z",
   "snapshotPolicy": {
     "privateMemoryFiles": "included in private redacted recovery snapshot",
     "excludedReinstallableOrGeneratedDirs": [
@@ -19,6 +19,7 @@
   "workspaceDirs": [
     "admin-bot",
     "bcg-coach",
+    "graphify-out",
     "kali-rbsd-cybersecurity",
     "manager-bot",
     "medication_agent",

@@ -254,3 +254,58 @@ Use separate statements inside conditional branches and validate the wrapper bef
 - Related Files: state/ai-leaderboard-current.json
 
 ---
+
+## [ERR-20261216-AP1] apply_patch_unavailable
+
+**Logged**: 2026-12-16T09:00:00Z
+**Priority**: low
+**Status**: pending
+**Area**: infra
+
+### Summary
+The documented apply_patch command is not installed in the cron shell.
+
+### Error
+```
+apply_patch: command not found
+```
+
+### Context
+- Attempted to update the verified daily report snapshot after email delivery.
+- The shell environment did not expose apply_patch; the JSON file remained unchanged.
+
+### Suggested Fix
+Expose apply_patch to the cron execution environment or document the supported patching tool; this run used a constrained jq transformation instead.
+
+### Metadata
+- Reproducible: unknown
+- Related Files: state/uk-cyber-fraud-snapshot.json
+
+---
+
+## [ERR-20261216-JQ1] jq_filter_quoting
+
+**Logged**: 2026-12-16T09:00:00Z
+**Priority**: low
+**Status**: pending
+**Area**: infra
+
+### Summary
+The first fallback snapshot transformation used literal backslash-n characters in the jq filter and failed to compile.
+
+### Error
+```
+jq: syntax error, unexpected INVALID_CHARACTER
+```
+
+### Context
+- The verified email had already been delivered; the snapshot was not changed.
+
+### Suggested Fix
+Use a multiline jq filter with actual newlines in the shell source.
+
+### Metadata
+- Reproducible: yes
+- Related Files: state/uk-cyber-fraud-snapshot.json
+
+---

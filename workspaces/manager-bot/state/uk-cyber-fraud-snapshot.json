@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:00:00Z",
-  "checked_at": "2026-12-15T09:00:00Z",
+  "generated_at": "2026-12-16T09:00:00Z",
+  "checked_at": "2026-12-16T09:00:00Z",
   "method": "Ordinal triage: 50% current official activity signal, 30% likely harm and breadth, 20% recency and cross-sector corroboration. Not a precise national prevalence ranking because official datasets use different scopes and definitions.",
   "items": [
     {
@@ -98,7 +98,7 @@
   "report_sha256": "9a233eb1981c1ed4cc58c78366a91327b66829447e66cdb12b6cd64b52253875",
   "source_validation": {
     "status": "passed",
-    "checked_at": "2026-12-15T09:00:00Z",
+    "checked_at": "2026-12-16T09:00:00Z",
     "sources": [
       "NCSC",
       "Stop! Think Fraud/GOV.UK",
@@ -114,39 +114,22 @@
       "Cifas figures are National Fraud Database member-case data for January-June 2026, not a complete count of all UK victimisation.",
       "Latest broad prevalence references on Stop! Think Fraud cover England and Wales; Scotland reporting route is separate."
     ],
-    "material_change": "Cifas current retrieval became available and materially strengthened current evidence: identity fraud 59% of more than 220,000 H1 2026 NFD cases, nearly 40,000 account-takeover cases, unauthorised SIM swaps up 402%, and money-muling cases up 70%. The new evidence added MULE-01, removed POST-01 from the top 15, and changed several ranks."
+    "material_change": "No material change. Current source checks continue to support the same canonical IDs, rankings, wording and source set. Report Fraud direct retrieval remains Cloudflare-blocked; current GOV.UK guidance confirms the official route, and no Report Fraud statistics were used."
   },
   "comparison": {
-    "previous_checked_at": "2026-12-14T09:00:00Z",
-    "canonical_ids_added": [
-      "MULE-01"
-    ],
-    "canonical_ids_removed": [
-      "POST-01"
-    ],
-    "material_rank_changes": [
-      "ID-01: 9 to 2 (Cifas H1 2026 identity-fraud volume evidence)",
-      "ATO-01: 5 to 3 (Cifas H1 2026 account-takeover evidence)",
-      "SHOP-01: 2 to 4 (reordered after identity/account-takeover evidence)",
-      "INV-01: 3 to 5 (reordered after identity/account-takeover evidence)",
-      "SIM-01: 11 to 7 (Cifas H1 2026 SIM-swap rise)",
-      "BEC-01: 4 to 8 (reordered after new evidence)",
-      "ROM-01: 7 to 11 (reordered after new evidence)"
-    ],
-    "material_wording_or_source_changes": [
-      "Cifas is now included as a validated current source after yesterday’s direct retrieval limitation.",
-      "ID-01, ATO-01, SIM-01 and MULE-01 include current Cifas H1 2026 figures.",
-      "FCA clone-firm and general scam guidance remains last updated 11 December 2026; Ofcom job-offer and festive warnings remain current.",
-      "Report Fraud and UK Finance direct access remained restricted; no unvalidated figures were reused."
-    ],
-    "notes": "Full report sent and independently verified before snapshot update."
+    "previous_checked_at": "2026-12-15T09:00:00Z",
+    "canonical_ids_added": [],
+    "canonical_ids_removed": [],
+    "material_rank_changes": [],
+    "material_wording_or_source_changes": [],
+    "notes": "No-change notice sent and independently verified before snapshot update."
   },
   "delivery": {
     "verified": true,
-    "message_id": "1a278f0e8dee7a86",
-    "thread_id": "1a278f0e8dee7a86",
+    "message_id": "1a27e1555b5b648c",
+    "thread_id": "1a27e1555b5b648c",
     "recipient": "vincent.reynolds@digitalrbs.co.uk",
-    "subject": "Daily UK Cyber-Fraud Report — 15 December 2026",
-    "verified_at": "2026-12-15T09:03:32Z"
+    "subject": "Daily UK Cyber-Fraud Report — no material change",
+    "verified_at": "2026-12-16T09:00:00Z"
   }
 }

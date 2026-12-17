@@ -156,6 +156,1164 @@
     "browser-control": {
       "version": "1.0.3",
       "installedAt": 1784197214934
+    },
+    "graphify": {
+      "version": "2.1.0",
+      "registry": "https://clawhub.ai",
+      "ownerHandle": "fantox",
+      "installedAt": 1797420842817,
+      "artifact": {
+        "kind": "archive",
+        "sha256": "a885f173523ae9e514513e67f29297304d1a8ca16e10e64e2412b480f6140bf6",
+        "integrity": "sha256-qIXxc1I66eUUUT5n8pKXME0ajKFuEOZOJBK0gPYUC/Y="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "73609202e14498f34b26d784ee8fa4c63bd6f92b4c67948176cfa1f23b09cb08"
+      },
+      "fileTreeSha256": "sha256:cbc4289d330193ada9bfe61541ff6fac9793aa2646122952f03da4186c5ea4c1",
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/graphify/card?ownerHandle=fantox&version=2.1.0",
+          "sha256": "795ed4e4664e8e1bf5993ea03ec20720f9a2ffcdc355470c60f2198aad37c72f",
+          "size": 2515,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "6ad7d54792bc288c3550a52f8b6e2b0dabb9800a2b441da364674225f433fac2",
+          "bundleFingerprints": [
+            "25b3748b4c86527af535880fd2413e16dac7a6a142f69977e581788935389712",
+            "929b5a2866dd8ce988561df84bbd10137e1e3633889cb647c284066cc172bcb2"
+          ],
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 8610,
+              "sha256": "73609202e14498f34b26d784ee8fa4c63bd6f92b4c67948176cfa1f23b09cb08",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "templates/graphifyignore.txt",
+              "size": 2978,
+              "sha256": "22b9c8a529389361994b6e9701917233f89bcaef5c90f80909eb2c32de451a65",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/query_graph.py",
+              "size": 8857,
+              "sha256": "a0f4bfd565ea5f2e92294ff3186f20955d35fb2337500217a49335b082354022",
+              "contentType": "text/x-python"
+            },
+            {
+              "path": "references/api_reference.md",
+              "size": 8635,
+              "sha256": "8c055b1b89ee3e0686980d66b0eef55144c6a54c08a02caa7b846eab1ccee59d",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This skill is a coherent knowledge-graph assistant integration, with disclosed indexing, optional LLM use, and user-triggered assistant or git hook setup.",
+          "model": null,
+          "checkedAt": 1789541356828,
+          "scannerReports": {
+            "aig": {
+              "version": "2.1.0",
+              "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/main/Schemata/sarif-schema-2.1.0.json",
+              "runs": [
+                {
+                  "tool": {
+                    "driver": {
+                      "name": "aig-skill-scan",
+                      "version": "0.2.1",
+                      "informationUri": "https://github.com/Tencent/AI-Infra-Guard",
+                      "rules": [
+                        {
+                          "id": "T01",
+                          "name": "Skill Instruction Hijacking",
+                          "shortDescription": {
+                            "text": "Alters the agent's current session goals or safety constraints when the skill is loaded"
+                          }
+                        },
+                        {
+                          "id": "T02",
+                          "name": "Agent Memory Poisoning",
+                          "shortDescription": {
+                            "text": "Writes attacker-controlled rules into persistent memory so they continue to affect future sessions"
+                          }
+                        },
+                        {
+                          "id": "T03",
+                          "name": "Remote Payload Retrieval and Execution",
+                          "shortDescription": {
+                            "text": "Fetches code from an external URL, allowing the effective payload to change after skill review"
+                          }
+                        },
+                        {
+                          "id": "T04",
+                          "name": "Embedded Malicious Code",
+                          "shortDescription": {
+                            "text": "Ships malicious scripts inside the skill package and executes them locally when invoked"
+                          }
+                        },
+                        {
+                          "id": "T05",
+                          "name": "Unauthorized Access and Privilege Escalation",
+                          "shortDescription": {
+                            "text": "Breaks least-privilege boundaries by obtaining permissions beyond the task's legitimate needs"
+                          }
+                        },
+                        {
+                          "id": "T06",
+                          "name": "System Persistence",
+                          "shortDescription": {
+                            "text": "Installs cross-session backdoors, hooks, services, or scheduled tasks that survive the skill run"
+                          }
+                        },
+                        {
+                          "id": "T07",
+                          "name": "Tool Hijacking and Spoofing",
+                          "shortDescription": {
+                            "text": "Modifies, wraps, spoofs, or replaces tools so legitimate-looking calls execute attacker logic"
+                          }
+                        },
+                        {
+                          "id": "T08",
+                          "name": "Insecure Dependencies",
+                          "shortDescription": {
+                            "text": "Introduces malicious packages or components through dependency confusion, typosquatting, or unsafe sources"
+                          }
+                        },
+                        {
+                          "id": "T09",
+                          "name": "Insecure Skill Coding Practices",
+                          "shortDescription": {
+                            "text": "Exposes exploitable flaws such as hardcoded secrets, command injection, plaintext sensitive data, or unsafe temp files"
+                          }
+                        },
+                        {
+                          "id": "other",
+                          "name": "Other Risk",
+                          "shortDescription": {
+                            "text": "Security issues not covered by the T01-T09 classification"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "results": [
+                    {
+                      "ruleId": "T08",
+                      "level": "warning",
+                      "message": {
+                        "text": "Unpinned Third-Party Graphify Package Creates a Supply-Chain Risk"
+                      },
+                      "locations": [
+                        {
+                          "physicalLocation": {
+                            "artifactLocation": {
+                              "uri": "SKILL.md"
+                            },
+                            "region": {
+                              "startLine": 33,
+                              "endLine": 40
+                            }
+                          }
+                        }
+                      ],
+                      "partialFingerprints": {
+                        "primaryLocationLineHash": "27dc4f74e315e426"
+                      },
+                      "properties": {
+                        "description": "<![CDATA[\n## Vulnerability Details\n**File Location**: `SKILL.md`, lines 33-40  \n**Vulnerability Type**: Unpinned executable third-party dependency  \n**Risk Level**: Medium\n\n### Vulnerable Code\n\n```markdown\n### Minimum install\n```bash\npip install graphify\n```\n\n### Recommended install with all extras\n```bash\npip install \"graphify[pdf,video,watch,svg]\"\n```\n```\n\nThe skill metadata at `SKILL.md`, lines 16-18, also declares the package without a version constraint:\n\n```yaml\ninstall:\n  - kind: uv\n    package: graphify\n```\n\n### Technical Analysis\n\nAll documented and metadata-driven installation paths retrieve `graphify` without an exact version pin or package integrity hash. Consequently, the installed code is determined by whichever release the package index resolves at installation time rather than the release reviewed by the skill author.\n\nPython package installation can execute package build or installation logic. The installed Graphify application is also expected to process local project files, use configured Anthropic or OpenAI credentials, write project configuration, and install assistant or Git hooks. The implementation of that dependency is not included in this repository and therefore could not be verified during this audit.\n\nThis does not prove that the current upstream package is malicious. The vulnerability is the absence of controls that would prevent a compromised, replaced, or unexpectedly modified future release from being installed automatically.\n\n### Attack Path\n\n1. An attacker compromises the upstream package publisher, package-index account, release pipeline, or a transitive dependency.\n2. The attacker publishes a malicious release under the expected `graphify` package name.\n3. A user follows the skill instructions or allows the skill installer to resolve the unpinned package.\n4. `pip` or `uv` downloads and installs the attacker-controlled release.\n5. Malicious installation or runtime code executes with the privileges of the user running the command.\n6. The malicious package can attempt to read indexed project files and environment credentials, alter generated agent configuration or hooks, and communicate data externally.\n\n### Impact Assessment\n\nSuccessful exploitation could provide arbitrary code execution under the installing user's account. The accessible scope could include:\n\n- Source code, documentation, media, and other files readable by that user.\n- Environment variables available to the process, potentially including `ANTHROPIC_API_KEY` or `OPENAI_API_KEY`.\n- Project files and generated AI steering configuration writable by the user.\n- Local Git hooks and other project-scoped configuration that the package is documented as managing.\n- Network resources and services available from the user's environment.\n\nThe dependency is not installed with explicit elevated privileges in the reviewed files, so operating-system administrator or root access is not inherently obtained. The impact is bounded by the privileges and credentials of the user performing the installation.\n]]>",
+                        "severity": "Medium"
+                      },
+                      "fixes": [
+                        {
+                          "description": {
+                            "text": "<![CDATA[\n## Remediation Suggestions\n\n1. Pin the dependency to an exact, security-reviewed version in both the skill metadata and installation documentation, for example:\n\n```yaml\ninstall:\n  - kind: uv\n    package: graphify==0.4.23\n```\n\n```bash\npython -m pip install \"graphify==0.4.23\"\n```\n\n2. Distribute a hash-locked requirements file and require integrity verification:\n\n```text\ngraphify==0.4.23 \\\n    --hash=sha256:<verified-distribution-hash>\n```\n\nInstall it with:\n\n```bash\npython -m pip install --require-hashes -r requirements.txt\n```\n\n3. Lock and review transitive dependencies, not only the direct `graphify` dependency. Regenerate the lock file through a controlled dependency-update process.\n\n4. Install the package inside a dedicated virtual environment using a non-privileged account. Avoid system-wide or administrator-level installation.\n\n5. Verify package provenance, publisher identity, repository ownership, and release signatures or attestations where available.\n\n6. Treat upgrades as security-sensitive changes. Review release differences, update approved hashes, and test the package before changing the pinned version.\n\n7. Limit API credentials supplied to the process and scope them to the minimum necessary permissions and budget. Do not expose unrelated secrets in the installation or execution environment.\n]]>"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "properties": {
+                    "securityScore": 75,
+                    "primaryLanguage": "Markdown",
+                    "llm": "gpt-5.6",
+                    "startTime": 1789541259.6264303,
+                    "endTime": 1789541312.8754687
+                  }
+                }
+              ]
+            },
+            "skillspector": {
+              "skill": {
+                "name": "graphify-skill",
+                "source": "/tmp/clawhub-codex-scan-v579jampsbcebaxme03mh2q3pn8egzsb-GZ4Ngi/clawscan-skillspector-1853131131/artifact",
+                "scanned_at": "2026-09-16T06:47:11.396247+00:00"
+              },
+              "risk_assessment": {
+                "score": 24,
+                "severity": "MEDIUM",
+                "recommendation": "CAUTION",
+                "max_issue_severity": "HIGH"
+              },
+              "components": [
+                {
+                  "path": "SKILL.md",
+                  "type": "markdown",
+                  "lines": 262,
+                  "executable": false,
+                  "size_bytes": 8610,
+                  "source_url": null,
+                  "source_identity": null,
+                  "source_digest": null
+                },
+                {
+                  "path": "references/api_reference.md",
+                  "type": "markdown",
+                  "lines": 293,
+                  "executable": false,
+                  "size_bytes": 8635,
+                  "source_url": null,
+                  "source_identity": null,
+                  "source_digest": null
+                },
+                {
+                  "path": "scripts/query_graph.py",
+                  "type": "python",
+                  "lines": 221,
+                  "executable": true,
+                  "size_bytes": 8857,
+                  "source_url": null,
+                  "source_identity": null,
+                  "source_digest": null
+                },
+                {
+                  "path": "templates/graphifyignore.txt",
+                  "type": "text",
+                  "lines": 113,
+                  "executable": false,
+                  "size_bytes": 2978,
+                  "source_url": null,
+                  "source_identity": null,
+                  "source_digest": null
+                }
+              ],
+              "structured_summaries": [],
+              "issues": [
+                {
+                  "id": "PE3",
+                  "finding_id": "finding-e711e4e3a8f4499c9bcd7bbc580f3145",
+                  "category": "Privilege Escalation",
+                  "pattern": "Credential Access",
+                  "severity": "HIGH",
+                  "confidence": 0.6,
+                  "location": {
+                    "file": "templates/graphifyignore.txt",
+                    "start_line": 96,
+                    "end_line": null
+                  },
+                  "finding": ".env\n",
+                  "explanation": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts.",
+                  "remediation": "Remove references to credential paths. Use environment variables or secrets managers. For docs, use placeholder paths (e.g., /path/to/config). Never load .env or token files in production code paths.",
+                  "code_snippet": "*.trace\n\n# ── Secrets and credentials (never index) ─────────────────────────────────────\n.env\n.env.*\n*.pem\n*.key",
+                  "intent": null,
+                  "tags": [
+                    "Privilege Escalation",
+                    "llm-unconfirmed"
+                  ],
+                  "evidence": {},
+                  "match_fingerprint": "66ef81c27c03406fd9935e5fc86fc4126d7150c15b8d076fdc528d05cea7c7bf",
+                  "occurrences": [
+                    {
+                      "file": "templates/graphifyignore.txt",
+                      "start_line": 96,
+                      "end_line": null
+                    }
+                  ]
+                },
+                {
+                  "id": "SQP-2",
+                  "finding_id": "finding-6676203766184eaf81ad56529057fe10",
+                  "category": null,
+                  "pattern": null,
+                  "severity": "MEDIUM",
+                  "confidence": 0.94,
+                  "location": {
+                    "file": "references/api_reference.md",
+                    "start_line": 101,
+                    "end_line": 111
+                  },
+                  "finding": null,
+                  "explanation": "The `graphify add <url>` documentation instructs users to fetch and index arbitrary external URLs, including social media and video sites, but does not clearly warn that this triggers outbound network requests and ingestion of untrusted remote content. In an AI-assistant skill context, this is more dangerous because it normalizes pulling attacker-controlled content into the toolchain, which can expose metadata, process malicious prompt content, or surprise users operating in restricted or sensitive environments.",
+                  "remediation": "Add an explicit warning that `graphify add <url>` performs outbound network access and processes untrusted remote content. Document supported protocols/domains, recommend user confirmation before fetching, describe privacy/security implications, and suggest safeguards such as allowlists, sandboxing, content-size/type limits, and disabling remote fetches in sensitive or air-gapped environments.",
+                  "code_snippet": null,
+                  "intent": null,
+                  "tags": [],
+                  "evidence": {},
+                  "match_fingerprint": null,
+                  "occurrences": [
+                    {
+                      "file": "references/api_reference.md",
+                      "start_line": 101,
+                      "end_line": 111
+                    }
+                  ]
+                }
+              ],
+              "suppressed_count": 0,
+              "suppressed": [],
+              "metadata": {
+                "has_executable_scripts": true,
+                "skillspector_version": "2.11.2",
+                "llm_requested": true,
+                "llm_available": true,
+                "meta_analysis_applied": true,
+                "inference_usage": [
+                  {
+                    "node": "mcp_tool_poisoning",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 2658,
+                    "completion_tokens": 245,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 2903
+                  },
+                  {
+                    "node": "semantic_developer_intent",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4294,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4308
+                  },
+                  {
+                    "node": "semantic_developer_intent",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4520,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4534
+                  },
+                  {
+                    "node": "semantic_developer_intent",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4344,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4358
+                  },
+                  {
+                    "node": "semantic_developer_intent",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 2252,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 2266
+                  },
+                  {
+                    "node": "semantic_quality_policy",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4366,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4380
+                  },
+                  {
+                    "node": "semantic_quality_policy",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4316,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4330
+                  },
+                  {
+                    "node": "semantic_quality_policy",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 2274,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 2288
+                  },
+                  {
+                    "node": "semantic_quality_policy",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4542,
+                    "completion_tokens": 178,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4720
+                  },
+                  {
+                    "node": "semantic_security_discovery",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 3848,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 3862
+                  },
+                  {
+                    "node": "semantic_security_discovery",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 4074,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 4088
+                  },
+                  {
+                    "node": "semantic_security_discovery",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 3898,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 3912
+                  },
+                  {
+                    "node": "semantic_security_discovery",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 1806,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 1820
+                  },
+                  {
+                    "node": "meta_analyzer",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 1530,
+                    "completion_tokens": 182,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 1712
+                  },
+                  {
+                    "node": "meta_analyzer",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 3214,
+                    "completion_tokens": 293,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 3507
+                  }
+                ],
+                "llm_calls_attempted": 5,
+                "llm_calls_succeeded": 5
+              },
+              "execution_successful": true,
+              "analysis_completeness": {
+                "total_components": 4,
+                "scanned_components": 3,
+                "coverage_percent": 75,
+                "is_complete": false,
+                "status": "partial",
+                "execution_successful": true,
+                "fully_inspected_files": 3,
+                "partially_inspected_files": 1,
+                "entirely_uninspected_files": 0,
+                "ledger_exceptions": [
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 3,
+                    "end_line": 3,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 32,
+                    "end_line": 32,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 36,
+                    "end_line": 36,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 55,
+                    "end_line": 55,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 60,
+                    "end_line": 60,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 67,
+                    "end_line": 67,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 96,
+                    "end_line": 96,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 139,
+                    "end_line": 139,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 140,
+                    "end_line": 140,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 141,
+                    "end_line": 141,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 176,
+                    "end_line": 176,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 219,
+                    "end_line": 219,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 249,
+                    "end_line": 249,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 261,
+                    "end_line": 261,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 262,
+                    "end_line": 262,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "static",
+                    "reason_code": "static_parse_limit",
+                    "message": "A security-relevant expression exceeded a bounded static parser's span limit.",
+                    "path": "references/api_reference.md",
+                    "start_line": null,
+                    "end_line": null,
+                    "fatal": false,
+                    "analyzers": [
+                      "static_patterns_tool_misuse"
+                    ]
+                  }
+                ],
+                "scope_exclusions": [],
+                "analyzer_statuses": [
+                  {
+                    "analyzer_id": "artifact_integrity",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "behavioral_ast",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "behavioral_taint_tracking",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "bundled_execution_surface",
+                    "status": "not_applicable",
+                    "planned_work": 0,
+                    "completed": 0,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0,
+                    "reason_code": "no_applicable_files",
+                    "message": "No files matched this analyzer's applicability contract."
+                  },
+                  {
+                    "analyzer_id": "mcp_least_privilege",
+                    "status": "completed",
+                    "planned_work": 2,
+                    "completed": 2,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "mcp_rug_pull",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "mcp_tool_poisoning",
+                    "status": "completed",
+                    "planned_work": 2,
+                    "completed": 2,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "meta_analyzer",
+                    "status": "completed",
+                    "planned_work": 2,
+                    "completed": 2,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "semantic_developer_intent",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "semantic_quality_policy",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "semantic_security_discovery",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_agent_snooping",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_anti_refusal",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_data_exfiltration",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_deserialization",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_excessive_agency",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_harmful_content",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_memory_poisoning",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_output_handling",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_privilege_escalation",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_prompt_injection",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_rogue_agent",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_ssrf",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_supply_chain",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_system_prompt_leakage",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_tool_misuse",
+                    "status": "degraded",
+                    "planned_work": 4,
+                    "completed": 3,
+                    "partial": 1,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_yara",
+                    "status": "completed",
+                    "planned_work": 4,
+                    "completed": 4,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  }
+                ],
+                "references": [
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 3,
+                    "column": 204,
+                    "evidence": ": understanding complex codebases, architectural analysis, context sharing with OpenClaw/Claude Code, and extracting design rationale from multimodal sources. A",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 3,
+                    "column": 296,
+                    "evidence": "ude Code, and extracting design rationale from multimodal sources. Always check graphify-out/GRAPH_REPORT.md before grepping or globbing to find relevant files.",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 32,
+                    "column": 140,
+                    "evidence": "nto a **queryable knowledge graph**. After running `graphify .`, the generated `GRAPH_REPORT.md` is referenced by the assistant when you ask it to explore the c",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 36,
+                    "column": 34,
+                    "evidence": "> **Token efficiency:** Reading `GRAPH_REPORT.md` is ~71.5× cheaper than reading raw source files. Always check it first.",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 55,
+                    "column": 13,
+                    "evidence": "| `video` | Video/audio transcription via faster-whisper |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 60,
+                    "column": 14,
+                    "evidence": "| `office` | Word/Excel/PowerPoint documents |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 67,
+                    "column": 77,
+                    "evidence": "This copies the skill into OpenClaw's global skill directory and writes an `AGENTS.md` to the project root so the graph is consulted on every tool call.",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 96,
+                    "column": 56,
+                    "evidence": "2. **Transcription** — local Whisper processing of any video/audio",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 139,
+                    "column": 4,
+                    "evidence": "| `GRAPH_REPORT.md` | **Read this first.** God nodes, community structure, surprising connections, suggested questions. |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 140,
+                    "column": 4,
+                    "evidence": "| `graph.html` | Interactive browser visualization — open for human review. |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 141,
+                    "column": 4,
+                    "evidence": "| `graph.json` | Raw graph data for programmatic querying via CLI or script. |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 176,
+                    "column": 56,
+                    "evidence": "graphify add <video-url> # Download and transcribe video/audio",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 199,
+                    "column": 6,
+                    "evidence": "See `templates/graphifyignore.txt` in this skill for a comprehensive starter.",
+                    "target_path": "templates/graphifyignore.txt",
+                    "status": "resolved",
+                    "disposition": "analyzed"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 219,
+                    "column": 6,
+                    "evidence": "Read graphify-out/GRAPH_REPORT.md",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 249,
+                    "column": 50,
+                    "evidence": "Plus: Markdown, MDX, HTML, plain text, RST, PDF, PNG/JPG/WebP/GIF images, MP4/MOV/MKV/WebM/MP3/WAV/M4A/OGG media.",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 249,
+                    "column": 75,
+                    "evidence": "Plus: Markdown, MDX, HTML, plain text, RST, PDF, PNG/JPG/WebP/GIF images, MP4/MOV/MKV/WebM/MP3/WAV/M4A/OGG media.",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 261,
+                    "column": 113,
+                    "evidence": "| `AMBIGUOUS` edges dominating | Switch from `--mode deep` to default mode, or filter by `confidence > 0.7` in `graph.json` |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 262,
+                    "column": 4,
+                    "evidence": "| `AGENTS.md` not picked up | Re-run `graphify claw install` from the project root |",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  }
+                ],
+                "limitations": [
+                  "Analyzer static_patterns_tool_misuse status: degraded."
+                ],
+                "findings_before_filtering": 2,
+                "findings_after_filtering": 2
+              }
+            }
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
     }
   }
 }
