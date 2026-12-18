@@ -336,3 +336,11 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-12-15 18:04 UTC)
 
 - Reviewed `.learnings` across all workspace roots for the preceding day. New signals: one 2026-12-15 Kali health observation confirms nominal config/gateway/Discord health while loopback-only binding, recurring global-install/update failure, missing backup status, and workspace drift remain operational/admin-sensitive; one resolved, non-reproducible Python send-wrapper syntax error was caught before delivery. Existing redacted-evidence, fallback-tooling, JSON-shape, and fail-fast guidance is already durable. No new feature request or repeated low-risk issue warranted auto-promotion; retain infrastructure and delivery-status items for admin review.
+
+## Consolidated Memory (2026-12-17 04:45 UTC)
+
+- Reviewed `.learnings` across all workspace roots since the 2026-12-15 18:04 UTC review. New signals: the 2026-12-16 Kali health observation again reports nominal gateway/config/Discord health alongside recurring update/install failure, loopback-only binding, missing backups, and unavailable security tools; these remain operational/admin-sensitive. Manager-bot also recorded the unavailable cron-shell `apply_patch` helper and a malformed literal-escape `jq` fallback; both repeat existing durable tooling guidance in `AGENTS.md`. No new feature request or additional safe auto-promotion was needed.
+
+## Consolidated Memory (2026-12-17 16:45 UTC)
+
+- Reviewed new `.learnings` across all workspace roots since the 2026-12-17 04:45 UTC review. New signal: the 2026-12-17 Kali health observation again reports nominal config/gateway/Discord health alongside recurring update/install failure, loopback-only binding, missing backups, and workspace drift. These remain operational/admin-sensitive; existing fallback-tooling and redacted-evidence guidance is already durable. No new feature request or safe auto-promotion was needed.
