@@ -1,11 +1,11 @@
 {
-  "extracted_at": "2026-12-17T08:00:23.375891+00:00",
+  "extracted_at": "2026-12-18T08:00:18.542632+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-12-16",
     "generation": "v2",
     "url": "https://livebench.ai/#",
-    "models": 31,
+    "models": 33,
     "overall_leaders": [
       {
         "model": "gemini-4-neon",
@@ -197,6 +197,23 @@
         "cost_per_successful_task": null
       },
       {
+        "model": "mistral-5-flash",
+        "display_name": "Mistral 5 Flash (Preview)",
+        "provider": "Mistral AI",
+        "open_weights": true,
+        "overall": 69.967,
+        "categories": {
+          "Long Agentic": 46.3,
+          "Reasoning": 91.6,
+          "Coding": 66.3,
+          "Browser": 69.6,
+          "Data Analysis": 81.6,
+          "Research": 76.5,
+          "Design": 78.9
+        },
+        "cost_per_successful_task": null
+      },
+      {
         "model": "minimax-m4",
         "display_name": "MiniMax M4",
         "provider": "MiniMax",
@@ -244,6 +261,23 @@
           "Data Analysis": 79.1,
           "Research": 82.1,
           "Design": 76.3
+        },
+        "cost_per_successful_task": null
+      },
+      {
+        "model": "mistral-5-nano",
+        "display_name": "Mistral 5 Nano (Preview)",
+        "provider": "Mistral AI",
+        "open_weights": true,
+        "overall": 64.55,
+        "categories": {
+          "Long Agentic": 39.5,
+          "Reasoning": 90.1,
+          "Coding": 61.5,
+          "Browser": 58.0,
+          "Data Analysis": 78.6,
+          "Research": 68.4,
+          "Design": 76.4
         },
         "cost_per_successful_task": null
       },
@@ -312,40 +346,6 @@
           "Data Analysis": 79.1,
           "Research": 81.7,
           "Design": 72.9
-        },
-        "cost_per_successful_task": null
-      },
-      {
-        "model": "glm-5.3-flash",
-        "display_name": "GLM-5.3 Flash",
-        "provider": "Z.AI",
-        "open_weights": true,
-        "overall": 59.417,
-        "categories": {
-          "Long Agentic": 20.7,
-          "Reasoning": 77.6,
-          "Coding": 63.4,
-          "Browser": 59.8,
-          "Data Analysis": 76.4,
-          "Research": 73.9,
-          "Design": 73.7
-        },
-        "cost_per_successful_task": null
-      },
-      {
-        "model": "qwen4-35b-a3b",
-        "display_name": "Qwen4-35B-A3B",
-        "provider": "Alibaba",
-        "open_weights": true,
-        "overall": 57.361,
-        "categories": {
-          "Long Agentic": 24.7,
-          "Reasoning": 75.8,
-          "Coding": 53.1,
-          "Browser": 49.9,
-          "Data Analysis": 74.2,
-          "Research": 77.5,
-          "Design": 73.2
         },
         "cost_per_successful_task": null
       }
@@ -576,6 +576,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "mistral-5-flash",
+          "display_name": "Mistral 5 Flash (Preview)",
+          "provider": "Mistral AI",
+          "open_weights": true,
+          "overall": 69.967,
+          "categories": {
+            "Long Agentic": 46.3,
+            "Reasoning": 91.6,
+            "Coding": 66.3,
+            "Browser": 69.6,
+            "Data Analysis": 81.6,
+            "Research": 76.5,
+            "Design": 78.9
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "deepseek-v4.1-flash-1214",
           "display_name": "DeepSeek V4.1 Flash 1214",
           "provider": "DeepSeek",
@@ -674,23 +691,6 @@
             "Data Analysis": 81.6,
             "Research": 93.0,
             "Design": 71.3
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "gpt-6.3-astra",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "open_weights": false,
-          "overall": 85.033,
-          "categories": {
-            "Long Agentic": 74.4,
-            "Reasoning": 90.1,
-            "Coding": 88.6,
-            "Browser": 96.6,
-            "Data Analysis": 82.9,
-            "Research": 86.8,
-            "Design": 84.8
           },
           "cost_per_successful_task": null
         }
@@ -1143,6 +1143,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "mistral-5-flash",
+          "display_name": "Mistral 5 Flash (Preview)",
+          "provider": "Mistral AI",
+          "open_weights": true,
+          "overall": 69.967,
+          "categories": {
+            "Long Agentic": 46.3,
+            "Reasoning": 91.6,
+            "Coding": 66.3,
+            "Browser": 69.6,
+            "Data Analysis": 81.6,
+            "Research": 76.5,
+            "Design": 78.9
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "muse-wonder-1.0",
           "display_name": "Muse Wonder 1.0",
           "provider": "Meta",
@@ -1190,23 +1207,6 @@
             "Data Analysis": 81.1,
             "Research": 90.1,
             "Design": 83.8
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "claude-opus-5.5",
-          "display_name": "Claude Opus 5.5",
-          "provider": "Anthropic",
-          "open_weights": false,
-          "overall": 82.344,
-          "categories": {
-            "Long Agentic": 72.8,
-            "Reasoning": 92.2,
-            "Coding": 79.3,
-            "Browser": 88.4,
-            "Data Analysis": 80.3,
-            "Research": 88.9,
-            "Design": 84.5
           },
           "cost_per_successful_task": null
         }

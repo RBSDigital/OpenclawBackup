@@ -344,3 +344,7 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-12-17 16:45 UTC)
 
 - Reviewed new `.learnings` across all workspace roots since the 2026-12-17 04:45 UTC review. New signal: the 2026-12-17 Kali health observation again reports nominal config/gateway/Discord health alongside recurring update/install failure, loopback-only binding, missing backups, and workspace drift. These remain operational/admin-sensitive; existing fallback-tooling and redacted-evidence guidance is already durable. No new feature request or safe auto-promotion was needed.
+
+## Consolidated Memory (2026-12-18 10:45 UTC)
+
+- Reviewed new `.learnings` across all workspace roots since the 2026-12-17 16:45 UTC review. New signal: the 2026-12-18 Kali health observation again confirms nominal config/gateway/Discord health while recurring update/install failure, loopback-only binding, missing package-lock/dependency status, missing backups, workspace drift, and limited security-tool availability remain operational/admin-sensitive. Existing fallback-tooling, redacted-evidence, and delivery-receipt guidance is already durable; no new feature request or safe auto-promotion was found.
