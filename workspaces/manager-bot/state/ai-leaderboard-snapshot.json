@@ -1,11 +1,11 @@
 {
-  "extracted_at": "2026-12-18T08:00:18.542632+00:00",
+  "extracted_at": "2026-12-19T08:00:14.292030+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-12-16",
     "generation": "v2",
     "url": "https://livebench.ai/#",
-    "models": 33,
+    "models": 34,
     "overall_leaders": [
       {
         "model": "gemini-4-neon",
@@ -93,6 +93,23 @@
         "cost_per_successful_task": null
       },
       {
+        "model": "gemini-helium",
+        "display_name": "Gemini Helium",
+        "provider": "Google",
+        "open_weights": false,
+        "overall": 80.922,
+        "categories": {
+          "Long Agentic": 72.0,
+          "Reasoning": 90.2,
+          "Coding": 73.8,
+          "Browser": 96.1,
+          "Data Analysis": 81.9,
+          "Research": 91.4,
+          "Design": 76.0
+        },
+        "cost_per_successful_task": null
+      },
+      {
         "model": "gpt-6.2-sol",
         "display_name": "GPT-6.2 Sol",
         "provider": "OpenAI",
@@ -157,23 +174,6 @@
           "Data Analysis": 59.5,
           "Research": 88.0,
           "Design": 81.3
-        },
-        "cost_per_successful_task": null
-      },
-      {
-        "model": "deepseek-v4.1-flash-1214",
-        "display_name": "DeepSeek V4.1 Flash 1214",
-        "provider": "DeepSeek",
-        "open_weights": true,
-        "overall": 70.244,
-        "categories": {
-          "Long Agentic": 45.8,
-          "Reasoning": 91.1,
-          "Coding": 67.3,
-          "Browser": 70.8,
-          "Data Analysis": 79.4,
-          "Research": 82.4,
-          "Design": 77.3
         },
         "cost_per_successful_task": null
       }
@@ -421,6 +421,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gemini-helium",
+          "display_name": "Gemini Helium",
+          "provider": "Google",
+          "open_weights": false,
+          "overall": 80.922,
+          "categories": {
+            "Long Agentic": 72.0,
+            "Reasoning": 90.2,
+            "Coding": 73.8,
+            "Browser": 96.1,
+            "Data Analysis": 81.9,
+            "Research": 91.4,
+            "Design": 76.0
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "gemini-4-carbon",
           "display_name": "Gemini 4 Carbon",
           "provider": "Google",
@@ -502,23 +519,6 @@
             "Data Analysis": 82.3,
             "Research": 79.1,
             "Design": 81.0
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "minimax-m4",
-          "display_name": "MiniMax M4",
-          "provider": "MiniMax",
-          "open_weights": true,
-          "overall": 69.889,
-          "categories": {
-            "Long Agentic": 50.9,
-            "Reasoning": 85.8,
-            "Coding": 60.2,
-            "Browser": 68.5,
-            "Data Analysis": 78.8,
-            "Research": 86.8,
-            "Design": 78.0
           },
           "cost_per_successful_task": null
         }
@@ -816,6 +816,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gemini-helium",
+          "display_name": "Gemini Helium",
+          "provider": "Google",
+          "open_weights": false,
+          "overall": 80.922,
+          "categories": {
+            "Long Agentic": 72.0,
+            "Reasoning": 90.2,
+            "Coding": 73.8,
+            "Browser": 96.1,
+            "Data Analysis": 81.9,
+            "Research": 91.4,
+            "Design": 76.0
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "inkling-2-small",
           "display_name": "Inkling 2 Small",
           "provider": "Thinking Machines",
@@ -848,23 +865,6 @@
             "Design": 79.7
           },
           "cost_per_successful_task": null
-        },
-        {
-          "model": "claude-sonnet-5.5",
-          "display_name": "Claude Sonnet 5.5",
-          "provider": "Anthropic",
-          "open_weights": false,
-          "overall": 75.378,
-          "categories": {
-            "Long Agentic": 62.5,
-            "Reasoning": 91.6,
-            "Coding": 68.7,
-            "Browser": 89.3,
-            "Data Analysis": 59.5,
-            "Research": 88.0,
-            "Design": 81.3
-          },
-          "cost_per_successful_task": null
         }
       ],
       "Browser": [
@@ -882,6 +882,23 @@
             "Data Analysis": 82.9,
             "Research": 86.8,
             "Design": 84.8
+          },
+          "cost_per_successful_task": null
+        },
+        {
+          "model": "gemini-helium",
+          "display_name": "Gemini Helium",
+          "provider": "Google",
+          "open_weights": false,
+          "overall": 80.922,
+          "categories": {
+            "Long Agentic": 72.0,
+            "Reasoning": 90.2,
+            "Coding": 73.8,
+            "Browser": 96.1,
+            "Data Analysis": 81.9,
+            "Research": 91.4,
+            "Design": 76.0
           },
           "cost_per_successful_task": null
         },
@@ -1020,23 +1037,6 @@
             "Design": 71.6
           },
           "cost_per_successful_task": null
-        },
-        {
-          "model": "gemini-4-carbon",
-          "display_name": "Gemini 4 Carbon",
-          "provider": "Google",
-          "open_weights": false,
-          "overall": 82.15,
-          "categories": {
-            "Long Agentic": 71.8,
-            "Reasoning": 90.6,
-            "Coding": 83.3,
-            "Browser": 80.0,
-            "Data Analysis": 86.5,
-            "Research": 92.5,
-            "Design": 80.8
-          },
-          "cost_per_successful_task": null
         }
       ],
       "Data Analysis": [
@@ -1143,6 +1143,23 @@
           "cost_per_successful_task": null
         },
         {
+          "model": "gemini-helium",
+          "display_name": "Gemini Helium",
+          "provider": "Google",
+          "open_weights": false,
+          "overall": 80.922,
+          "categories": {
+            "Long Agentic": 72.0,
+            "Reasoning": 90.2,
+            "Coding": 73.8,
+            "Browser": 96.1,
+            "Data Analysis": 81.9,
+            "Research": 91.4,
+            "Design": 76.0
+          },
+          "cost_per_successful_task": null
+        },
+        {
           "model": "mistral-5-flash",
           "display_name": "Mistral 5 Flash (Preview)",
           "provider": "Mistral AI",
@@ -1190,23 +1207,6 @@
             "Data Analysis": 81.5,
             "Research": 94.5,
             "Design": 86.5
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "gpt-6.2-sol",
-          "display_name": "GPT-6.2 Sol",
-          "provider": "OpenAI",
-          "open_weights": false,
-          "overall": 79.956,
-          "categories": {
-            "Long Agentic": 63.6,
-            "Reasoning": 90.6,
-            "Coding": 77.8,
-            "Browser": 88.2,
-            "Data Analysis": 81.1,
-            "Research": 90.1,
-            "Design": 83.8
           },
           "cost_per_successful_task": null
         }
@@ -1277,6 +1277,23 @@
             "Data Analysis": 86.5,
             "Research": 92.5,
             "Design": 80.8
+          },
+          "cost_per_successful_task": null
+        },
+        {
+          "model": "gemini-helium",
+          "display_name": "Gemini Helium",
+          "provider": "Google",
+          "open_weights": false,
+          "overall": 80.922,
+          "categories": {
+            "Long Agentic": 72.0,
+            "Reasoning": 90.2,
+            "Coding": 73.8,
+            "Browser": 96.1,
+            "Data Analysis": 81.9,
+            "Research": 91.4,
+            "Design": 76.0
           },
           "cost_per_successful_task": null
         },
@@ -1362,23 +1379,6 @@
             "Data Analysis": 78.2,
             "Research": 88.5,
             "Design": 65.9
-          },
-          "cost_per_successful_task": null
-        },
-        {
-          "model": "claude-sonnet-5.5",
-          "display_name": "Claude Sonnet 5.5",
-          "provider": "Anthropic",
-          "open_weights": false,
-          "overall": 75.378,
-          "categories": {
-            "Long Agentic": 62.5,
-            "Reasoning": 91.6,
-            "Coding": 68.7,
-            "Browser": 89.3,
-            "Data Analysis": 59.5,
-            "Research": 88.0,
-            "Design": 81.3
           },
           "cost_per_successful_task": null
         }

@@ -309,3 +309,32 @@ Use a multiline jq filter with actual newlines in the shell source.
 - Related Files: state/uk-cyber-fraud-snapshot.json
 
 ---
+
+## [ERR-20261219-001] apply_patch-unavailable
+
+**Logged**: 2026-12-19T09:01:10Z
+**Priority**: low
+**Status**: pending
+**Area**: infra
+
+### Summary
+The scheduled shell did not provide the required apply_patch executable while recording a verified report delivery.
+
+### Error
+```
+/bin/bash: apply_patch: command not found
+```
+
+### Context
+- Attempted to patch the durable UK cyber-fraud snapshot after Gmail delivery verification.
+- The patch command lacked fail-fast handling, so a subsequent JSON validation message initially appeared despite the patch not applying.
+- Snapshot was subsequently updated with a bounded Python fallback and validated with json.tool.
+
+### Suggested Fix
+Provide the standard apply_patch helper in scheduled shells and use fail-fast wrappers around patch operations.
+
+### Metadata
+- Reproducible: unknown
+- Related Files: state/uk-cyber-fraud-snapshot.json
+
+---

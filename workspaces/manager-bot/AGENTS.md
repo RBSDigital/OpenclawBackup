@@ -182,6 +182,13 @@ Skills define how tools work. Keep environment-specific local notes in this sect
 
 ### Local notes (migrated from TOOLS.md)
 
+# TOOLS.md - Local Tooling Notes
+
+- Scheduled shells may lack `rg` and the `apply_patch` executable. Use bounded `find`/`grep`/`sed` for read-only searches and the native patch tool (or a controlled fallback) for edits.
+- Wrap patch/fallback and validation steps in fail-fast handling so a failed edit cannot be reported as successful.
+
+
+
 # Tool notes
 
 - Gmail delivery verification via `gog` returns `headers` as a lowercase-keyed object (for example, `headers.to` and `headers.subject`), not an array. Inspect the returned JSON shape before writing assertions.
@@ -245,7 +252,7 @@ Skills define how tools work. Keep environment-specific local notes in this sect
 
 ## Runtime patching
 
-- The `apply_patch` shell helper may be absent from scheduled-job PATH even when the agent patch tool is available; use the agent patch tool or a controlled fallback rather than treating this as an automation blocker.
+- The `apply_patch` shell helper may be absent from scheduled-job PATH even when the agent patch tool is available; use the agent patch tool or a controlled fallback rather than treating this as an automation blocker. Wrap fallback edits and their validation in fail-fast handling so a failed patch cannot be reported as successful.
 - `rg` may also be absent in scheduled-job PATH; use `grep`/`find` or the runtime search tool as a bounded fallback.
 
 ## JSON verification

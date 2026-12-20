@@ -1,0 +1,4 @@
+[manager-bot/sessions/manager-bot/4e1cd445-09ac-4cf9-b901-d1f729579857#L15] Assistant: Review window: 2026-12-19 to 2026-12-20 UTC. - **New items** - `apply_patch` unavailable in scheduled shell; fallback succeeded. - Cybersecurity health audit delivery timed out without receipt. - **Repeated patterns** - Missing shell utilities (`rg`, `apply
+[manager-bot/sessions/manager-bot/4e1cd445-09ac-4cf9-b901-d1f729579857#L15] Assistant: **Feature requests:** none new.
+[manager-bot/sessions/manager-bot/839583fb-4f84-4d91-be6a-3ade61add976#L2601] Assistant: Review window: 2026-12-19 to 2026-12-20 UTC. - **New items** - `apply_patch` unavailable in scheduled shell; fallback succeeded. - Cybersecurity health audit delivery timed out without receipt. - **Repeated patterns** - Missing shell utilities (`rg`, `app
+[manager-bot/sessions/manager-bot/839583fb-4f84-4d91-be6a-3ade61add976#L2601] Assistant: **Feature requests:** none new.
