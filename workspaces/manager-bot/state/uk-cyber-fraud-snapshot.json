@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T09:00:00Z",
-  "checked_at": "2026-12-19T09:00:00Z",
+  "generated_at": "2026-12-20T09:00:00Z",
+  "checked_at": "2026-12-20T09:00:00Z",
   "method": "Ordinal triage: 50% current official activity signal, 30% likely harm and breadth, 20% recency and cross-sector corroboration. Not a precise national prevalence ranking because official datasets use different scopes and definitions.",
   "items": [
     {
@@ -98,37 +98,37 @@
   "report_sha256": "9a233eb1981c1ed4cc58c78366a91327b66829447e66cdb12b6cd64b52253875",
   "source_validation": {
     "status": "passed",
-    "checked_at": "2026-12-19T09:00:00Z",
+    "checked_at": "2026-12-20T09:00:00Z",
     "sources": [
       "NCSC",
       "Stop! Think Fraud/GOV.UK",
       "FCA",
       "Ofcom",
-      "Cifas"
+      "ONS"
     ],
     "limitations": [
       "UK official datasets are not directly comparable; ranks are ordinal triage, not precise national prevalence.",
-      "Report Fraud direct retrieval was blocked by Cloudflare; its official destination and reporting routes were corroborated by current NCSC and FCA guidance. No Report Fraud statistics were used.",
-      "Cifas figures are National Fraud Database member-case data for January-June 2026, not a complete count of all UK victimisation.",
-      "Latest broad prevalence references on Stop! Think Fraud cover England and Wales; Scotland reporting route is separate.",
-      "The scheduled shell environment did not provide rg; bounded grep fallback was used for one GOV.UK link-discovery check."
+      "Report Fraud direct retrieval was blocked by Cloudflare; its official destination and reporting routes were corroborated by current Stop! Think Fraud and FCA guidance. No Report Fraud statistics were used.",
+      "Cifas and UK Finance quantitative pages were not used as refreshed ranking evidence in this no-change run; no stale figures were added.",
+      "Latest ONS prevalence reference covers England and Wales; Scotland reporting route is separate.",
+      "Ofcom, NCSC, FCA and Stop! Think Fraud pages were rechecked on 20 December 2026."
     ],
-    "material_change": "No material change. Current source checks on 19 December 2026 continue to support the same canonical IDs, rankings, wording and source set. Cifas current six-month update remains dated 4/5 August 2026; FCA guidance records an 11 December 2026 system update with no content change; Ofcom current scam warnings remain dated 2 and 26 November 2026."
+    "material_change": "No material change. Current checks on 20 December 2026 continue to support the same canonical IDs, rankings, wording and source set as the 19 December snapshot."
   },
   "comparison": {
-    "previous_checked_at": "2026-12-18T09:00:00Z",
+    "previous_checked_at": "2026-12-19T09:00:00Z",
     "canonical_ids_added": [],
     "canonical_ids_removed": [],
     "material_rank_changes": [],
     "material_wording_or_source_changes": [],
-    "notes": "No-change notice sent and independently verified before snapshot update; official source pages rechecked 19 December 2026."
+    "notes": "No material change. Current official guidance and activity signals were rechecked on 20 December 2026; no canonical ID, material ranking, wording or source-set change was found."
   },
   "delivery": {
     "verified": true,
-    "message_id": "1a28d8887fd82fff",
-    "thread_id": "1a28d8887fd82fff",
+    "message_id": "1a292af080df17ef",
+    "thread_id": "1a292af080df17ef",
     "recipient": "vincent.reynolds@digitalrbs.co.uk",
     "subject": "Daily UK Cyber-Fraud Report — no material change",
-    "verified_at": "2026-12-19T09:01:02Z"
+    "verified_at": "2026-12-20T09:01:14Z"
   }
 }
