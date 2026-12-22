@@ -1,16 +1,16 @@
 {
   "ok": true,
-  "ts": 1797827447184,
-  "durationMs": 21,
+  "ts": 1797913845127,
+  "durationMs": 15,
   "eventLoop": {
     "degraded": false,
     "degradedSinceMs": null,
     "reasons": [],
-    "intervalMs": 1019.3206869999412,
-    "delayP99Ms": 22,
-    "delayMaxMs": 22,
-    "utilization": 0.011,
-    "cpuCoreRatio": 0.02
+    "intervalMs": 1000.139916999964,
+    "delayP99Ms": 24.5,
+    "delayMaxMs": 24.5,
+    "utilization": 0.007,
+    "cpuCoreRatio": 0.009
   },
   "plugins": {
     "loaded": [
@@ -41,13 +41,13 @@
     "discord": {
       "accountId": "default",
       "enabled": true,
-      "lastStartAt": 1797826452644,
+      "lastStartAt": 1797912548779,
       "lastStopAt": null,
       "restartPending": false,
       "reconnectAttempts": 0,
-      "lastConnectedAt": 1797826455478,
-      "lastEventAt": 1797826455478,
-      "lastTransportActivityAt": 1797827440852,
+      "lastConnectedAt": 1797912551474,
+      "lastEventAt": 1797912551474,
+      "lastTransportActivityAt": 1797913819355,
       "lifecycle": "ready",
       "busy": false,
       "activeRuns": 0,
@@ -80,13 +80,13 @@
         "default": {
           "accountId": "default",
           "enabled": true,
-          "lastStartAt": 1797826452644,
+          "lastStartAt": 1797912548779,
           "lastStopAt": null,
           "restartPending": false,
           "reconnectAttempts": 0,
-          "lastConnectedAt": 1797826455478,
-          "lastEventAt": 1797826455478,
-          "lastTransportActivityAt": 1797827440852,
+          "lastConnectedAt": 1797912551474,
+          "lastEventAt": 1797912551474,
+          "lastTransportActivityAt": 1797913819355,
           "lifecycle": "ready",
           "busy": false,
           "activeRuns": 0,
@@ -121,13 +121,13 @@
     "telegram": {
       "accountId": "default",
       "enabled": true,
-      "lastStartAt": 1797826452645,
+      "lastStartAt": 1797912548779,
       "lastStopAt": null,
       "restartPending": false,
       "reconnectAttempts": 0,
-      "lastConnectedAt": 1797827423352,
-      "lastEventAt": 1797827423352,
-      "lastTransportActivityAt": 1797827423352,
+      "lastConnectedAt": 1797913824085,
+      "lastEventAt": 1797913824085,
+      "lastTransportActivityAt": 1797913824085,
       "lifecycle": "ready",
       "lastInboundAt": null,
       "lastOutboundAt": null,
@@ -144,13 +144,13 @@
         "default": {
           "accountId": "default",
           "enabled": true,
-          "lastStartAt": 1797826452645,
+          "lastStartAt": 1797912548779,
           "lastStopAt": null,
           "restartPending": false,
           "reconnectAttempts": 0,
-          "lastConnectedAt": 1797827423352,
-          "lastEventAt": 1797827423352,
-          "lastTransportActivityAt": 1797827423352,
+          "lastConnectedAt": 1797913824085,
+          "lastEventAt": 1797913824085,
+          "lastTransportActivityAt": 1797913824085,
           "lifecycle": "ready",
           "lastInboundAt": null,
           "lastOutboundAt": null,
@@ -194,28 +194,28 @@
         "recent": [
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797822000811,
-            "age": 5446356
+            "updatedAt": 1797908400657,
+            "age": 5444458
           },
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797811494935,
-            "age": 15952232
+            "updatedAt": 1797897894972,
+            "age": 15950143
           },
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797806731462,
-            "age": 20715705
+            "updatedAt": 1797893131540,
+            "age": 20713575
           },
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797789640217,
-            "age": 37806950
+            "updatedAt": 1797876054505,
+            "age": 37790610
           },
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797789600307,
-            "age": 37846860
+            "updatedAt": 1797876000223,
+            "age": 37844892
           }
         ]
       }
@@ -233,32 +233,32 @@
       },
       "sessions": {
         "path": "/home/vin/.openclaw/agents/researcher-bot/agent/openclaw-agent.sqlite",
-        "count": 7,
+        "count": 6,
         "recent": [
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797755673536,
-            "age": 71773634
-          },
-          {
-            "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797755673535,
-            "age": 71773635
+            "age": 158171581
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791277974394,
-            "age": 6549472776
+            "age": 6635870723
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791275270090,
-            "age": 6552177080
+            "age": 6638575027
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1781764610344,
-            "age": 16062836826
+            "age": 16149234773
+          },
+          {
+            "key": "[REDACTED_SECRET]",
+            "updatedAt": 1781598922730,
+            "age": 16314922387
           }
         ]
       }
@@ -281,27 +281,27 @@
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797396381426,
-            "age": 431065746
+            "age": 517463692
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791275296364,
-            "age": 6552150808
+            "age": 6638548754
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1784119360964,
-            "age": 13708086208
+            "age": 13794484154
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1782010100171,
-            "age": 15817347001
+            "age": 15903744947
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1781916502008,
-            "age": 15910945164
+            "age": 15997343110
           }
         ]
       }
@@ -324,27 +324,27 @@
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797332411591,
-            "age": 495035582
+            "age": 581433528
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791276669440,
-            "age": 6550777733
+            "age": 6637175679
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791276597604,
-            "age": 6550849569
+            "age": 6637247515
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791276571887,
-            "age": 6550875286
+            "age": 6637273232
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1782939664054,
-            "age": 14887783119
+            "age": 14974181065
           }
         ]
       }
@@ -367,17 +367,17 @@
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797501410588,
-            "age": 326036586
+            "age": 412434532
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1789197970773,
-            "age": 8629476401
+            "age": 8715874347
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1786712879353,
-            "age": 11114567821
+            "age": 11200965767
           }
         ]
       }
@@ -400,17 +400,17 @@
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797517336407,
-            "age": 310110768
+            "age": 396508714
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791275346121,
-            "age": 6552101054
+            "age": 6638499000
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1782037432244,
-            "age": 15790014931
+            "age": 15876412877
           }
         ]
       }
@@ -434,17 +434,17 @@
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797591814779,
-            "age": 235632397
+            "age": 322030343
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1796464401132,
-            "age": 1363046044
+            "age": 1449443990
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1789197989439,
-            "age": 8629457737
+            "age": 8715855683
           }
         ]
       }
@@ -468,22 +468,22 @@
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797597461229,
-            "age": 229985949
+            "age": 316383894
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797495093818,
-            "age": 332353360
+            "age": 418751305
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797494401654,
-            "age": 333045524
+            "age": 419443469
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791275879024,
-            "age": 6551568154
+            "age": 6637966099
           }
         ]
       }
@@ -506,23 +506,23 @@
         "recent": [
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797809278857,
-            "age": 18168322
+            "updatedAt": 1797895682805,
+            "age": 18162318
           },
           {
             "key": "[REDACTED_SECRET]",
-            "updatedAt": 1797756488193,
-            "age": 70958986
+            "updatedAt": 1797842888286,
+            "age": 70956837
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1797377255036,
-            "age": 450192143
+            "age": 536590087
           },
           {
             "key": "[REDACTED_SECRET]",
             "updatedAt": 1791318600779,
-            "age": 6508846400
+            "age": 6595244344
           }
         ]
       }
@@ -534,28 +534,28 @@
     "recent": [
       {
         "key": "[REDACTED_SECRET]",
-        "updatedAt": 1797822000811,
-        "age": 5446356
+        "updatedAt": 1797908400657,
+        "age": 5444458
       },
       {
         "key": "[REDACTED_SECRET]",
-        "updatedAt": 1797811494935,
-        "age": 15952232
+        "updatedAt": 1797897894972,
+        "age": 15950143
       },
       {
         "key": "[REDACTED_SECRET]",
-        "updatedAt": 1797806731462,
-        "age": 20715705
+        "updatedAt": 1797893131540,
+        "age": 20713575
       },
       {
         "key": "[REDACTED_SECRET]",
-        "updatedAt": 1797789640217,
-        "age": 37806950
+        "updatedAt": 1797876054505,
+        "age": 37790610
       },
       {
         "key": "[REDACTED_SECRET]",
-        "updatedAt": 1797789600307,
-        "age": 37846860
+        "updatedAt": 1797876000223,
+        "age": 37844892
       }
     ]
   }
