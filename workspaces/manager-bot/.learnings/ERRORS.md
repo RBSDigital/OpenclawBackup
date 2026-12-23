@@ -338,3 +338,26 @@ Provide the standard apply_patch helper in scheduled shells and use fail-fast wr
 - Related Files: state/uk-cyber-fraud-snapshot.json
 
 ---
+
+## [ERR-20261222-002] patch-helper-unavailable
+
+**Logged**: 2026-12-22T09:00:35Z
+**Priority**: low
+**Status**: pending
+**Area**: tooling
+
+### Summary
+The workspace does not provide the required `apply_patch` helper.
+
+### Context
+- Attempted to use `apply_patch` for the learning-log append; shell returned command not found.
+- Used a minimal Python append only for this required error log.
+
+### Suggested Fix
+Provide or document the patch helper in scheduled shells.
+
+### Metadata
+- Reproducible: yes
+- Related Files: .learnings/ERRORS.md
+
+---

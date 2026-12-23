@@ -184,6 +184,14 @@ Skills define how tools work. Keep environment-specific local notes in this sect
 
 # TOOLS.md - Local Tooling Notes
 
+- Scheduled shells may not provide the `apply_patch` executable. Check availability before invoking it; use the native patch tool when available, otherwise a controlled `python3` or other bounded fallback, and validate both the edit and its exit status.
+- Keep patch/fallback and validation steps fail-fast so a failed edit cannot be reported as successful.
+- If `rg` is unavailable in a scheduled runtime, use bounded `find`/`grep`/`sed` for read-only searches.
+
+
+
+# TOOLS.md - Local Tooling Notes
+
 - Scheduled shells may lack `rg` and the `apply_patch` executable. Use bounded `find`/`grep`/`sed` for read-only searches and the native patch tool (or a controlled fallback) for edits.
 - Wrap patch/fallback and validation steps in fail-fast handling so a failed edit cannot be reported as successful.
 

@@ -352,3 +352,7 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-12-19 12:04 UTC)
 
 - Reviewed `.learnings` across all workspace roots for the preceding day. New signals: one Kali health observation again reports nominal config/gateway/Discord health alongside recurring update/install failure, loopback-only binding, missing backups, workspace drift, limited security-tool availability, and an unconfirmed admin-desk delivery; these remain operational/admin-sensitive. Manager-bot also recorded another unavailable cron-shell `apply_patch` helper, already covered by durable fallback-tooling and fail-fast guidance. No new feature request or additional safe auto-promotion was needed.
+
+## Consolidated Memory (2026-12-22 10:45 UTC)
+
+- Reviewed new `.learnings` across all workspace roots since the 2026-12-19 12:04 UTC review. New signal: manager-bot recorded another unavailable cron-shell `apply_patch` helper while appending a learning; this repeats the durable fallback-tooling guidance already present in `AGENTS.md`. No new feature requests. Kali's recurring update/install, loopback-binding, backup, workspace-drift, and delivery-status items remain operational/admin-sensitive; no further auto-promotion or remediation was warranted.
