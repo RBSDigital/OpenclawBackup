@@ -356,3 +356,7 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-12-22 10:45 UTC)
 
 - Reviewed new `.learnings` across all workspace roots since the 2026-12-19 12:04 UTC review. New signal: manager-bot recorded another unavailable cron-shell `apply_patch` helper while appending a learning; this repeats the durable fallback-tooling guidance already present in `AGENTS.md`. No new feature requests. Kali's recurring update/install, loopback-binding, backup, workspace-drift, and delivery-status items remain operational/admin-sensitive; no further auto-promotion or remediation was warranted.
+
+## Consolidated Memory (2026-12-23 18:04 UTC)
+
+- Reviewed new `.learnings` across all workspace roots since the 2026-12-22 10:45 UTC review. New signals: one Kali health observation with recurring update/install, loopback-binding, reconnect, precedence, migration, and unconfirmed admin-desk delivery drift; and one UK fraud-report run that briefly selected no-change despite unavailable authoritative sources before correction and snapshot restoration. The source-availability warning gate is already durable in `AGENTS.md`; tooling fallback guidance is already durable. No new feature request or safe auto-promotion; retain infrastructure, source-gating, and delivery-status items for admin review.

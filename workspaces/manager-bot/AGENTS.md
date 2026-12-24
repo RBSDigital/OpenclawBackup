@@ -110,6 +110,7 @@ Use `COST_POLICY.md` for token-cost discipline: deterministic tools first, bound
 - If `rg` is unavailable in a scheduled shell, use bounded `find`/`grep`/`sed` fallbacks and record that limitation; do not treat the missing convenience tool as a health failure.
 - Make validation/preflight wrappers fail fast (for example, enable shell `set -e` or check each exit code) before any delivery step; re-verify the delivered output independently.
 - Record the exact delivery outcome for scheduled reports; if no route is available or delivery times out, mark delivery unconfirmed rather than claiming success.
+- If any required authoritative source is unavailable or fails validation, force the warning/blocked path; never select “no change” from partial source coverage.
 - For JS-backed or protected sources, use source-specific retrieval with browser-like headers, bounded request timeouts, a hard wall-clock deadline, release/asset discovery, immediate handling for deterministic 404s, and a non-empty ranking/data-row validation gate; do not infer availability from HTTP status alone.
 
 ## Shared Agent Memory Vault

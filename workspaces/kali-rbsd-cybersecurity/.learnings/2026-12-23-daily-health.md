@@ -1,0 +1,5 @@
+# 2026-12-23 daily health observation
+
+- Evidence (2026-12-23 08:48 UTC): config validation passed; active `openclaw.json` and `openclaw.json.last-good` SHA-256 matched; gateway service was active with a healthy loopback probe; host uptime was 66d10h; Discord was connected and the Kali peer-specific route was visible; workspace and engagement-gate files were present and non-empty. Named security-tool availability was limited to `tcpdump`.
+- Durable drift: loopback-only gateway binding, recurring `global-install-failed` update state, no recorded backups, Discord reconnect events, skill-precedence collisions, and legacy session migration warnings remain admin-review items. The redacted `#admin-desk` audit send timed out without a delivery receipt.
+- Improvement: preserve bounded redacted evidence and the exact delivery outcome; continue using local read-only checks and `find`/`grep`/`sed` fallbacks. No network testing, package/update, restart, permission, credential, or service changes were performed.

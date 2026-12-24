@@ -361,3 +361,27 @@ Provide or document the patch helper in scheduled shells.
 - Related Files: .learnings/ERRORS.md
 
 ---
+
+## [ERR-20261223-002] uk-fraud-source-gate
+
+**Logged**: 2026-12-23T09:03:20Z
+**Priority**: medium
+**Status**: pending
+**Area**: docs
+
+### Summary
+A no-change email was initially sent before applying the job's strict unavailable-source gate; it was corrected with a warning email and the snapshot was restored.
+
+### Context
+- Action Fraud/Report Fraud retrieval was blocked by Cloudflare and UK Finance returned HTTP 403.
+- The no-change message was corrected with a source-validation warning.
+- The durable snapshot was restored to the prior verified state and was not advanced for this run.
+
+### Suggested Fix
+Evaluate every attempted authoritative source endpoint for availability before selecting no-change; any unavailable required source must force the warning path.
+
+### Metadata
+- Reproducible: unknown
+- Related Files: state/uk-cyber-fraud-snapshot.json
+
+---
