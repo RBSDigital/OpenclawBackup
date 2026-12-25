@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-23T08:00:20.445422+00:00",
+  "extracted_at": "2026-12-24T08:00:24.321511+00:00",
   "livebench": {
     "source": "LiveBench",
     "release": "2026-12-16",
@@ -1583,7 +1583,7 @@
           "model": "Sonnet 5.5 (xhigh)",
           "score": 46.12,
           "uncertainty": 1.95,
-          "calibration_error": null
+          "calibration_error": 51.0
         }
       ]
     },
@@ -1618,6 +1618,13 @@
           "model": "Gemini 4 Neon xhigh",
           "score": 57.38,
           "uncertainty": 0.99,
+          "calibration_error": null
+        },
+        {
+          "rank": 3,
+          "model": "Muse Spark Open xhigh",
+          "score": 57.11,
+          "uncertainty": 0.52,
           "calibration_error": null
         }
       ]
