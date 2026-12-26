@@ -183,6 +183,12 @@ Skills define how tools work. Keep environment-specific local notes in this sect
 
 ### Local notes (migrated from TOOLS.md)
 
+# Tooling notes
+
+- Scheduled shells may not provide `apply_patch` or the `python` alias. Use `python3` for scripts and a narrowly scoped, fail-fast fallback when patching is required; validate the resulting file afterward.
+
+
+
 # TOOLS.md - Local Tooling Notes
 
 - Scheduled shells may not provide the `apply_patch` executable. Check availability before invoking it; use the native patch tool when available, otherwise a controlled `python3` or other bounded fallback, and validate both the edit and its exit status.

@@ -385,3 +385,32 @@ Evaluate every attempted authoritative source endpoint for availability before s
 - Related Files: state/uk-cyber-fraud-snapshot.json
 
 ---
+
+## [ERR-20261225-001] snapshot-patch-tool
+
+**Logged**: 2026-12-25T09:02:00Z
+**Priority**: low
+**Status**: pending
+**Area**: infra
+
+### Summary
+The preferred `apply_patch` command was unavailable in the cron shell; the fallback `python3` executable was used for the narrowly scoped JSON update.
+
+### Error
+```
+/bin/bash: apply_patch: command not found
+/bin/bash: python: command not found
+```
+
+### Context
+- Operation: update verified UK cyber-fraud snapshot after Gmail delivery verification.
+- `python3`, `jq`, and `git` were available; `python` was not.
+
+### Suggested Fix
+Provide the standard patch helper in scheduled-job shells, or document `python3` as the approved fallback when it is absent.
+
+### Metadata
+- Reproducible: unknown
+- Related Files: state/uk-cyber-fraud-snapshot.json
+
+---

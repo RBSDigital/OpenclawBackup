@@ -360,3 +360,7 @@ Good research prompts include the decision supported, exact question, timeframe,
 ## Consolidated Memory (2026-12-23 18:04 UTC)
 
 - Reviewed new `.learnings` across all workspace roots since the 2026-12-22 10:45 UTC review. New signals: one Kali health observation with recurring update/install, loopback-binding, reconnect, precedence, migration, and unconfirmed admin-desk delivery drift; and one UK fraud-report run that briefly selected no-change despite unavailable authoritative sources before correction and snapshot restoration. The source-availability warning gate is already durable in `AGENTS.md`; tooling fallback guidance is already durable. No new feature request or safe auto-promotion; retain infrastructure, source-gating, and delivery-status items for admin review.
+
+## Consolidated Memory (2026-12-25 12:04 UTC)
+
+- Reviewed `.learnings` across all workspace roots for the preceding day. New signal: one manager-bot cron entry again reports unavailable `apply_patch` and `python` aliases while updating a verified snapshot; the approved `python3` fallback and patch-helper fallback are already durable in `AGENTS.md`/`TOOLS.md`. No new feature requests or safe auto-promotion. Infrastructure and delivery-status items remain admin-review-sensitive.
